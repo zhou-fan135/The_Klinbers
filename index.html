@@ -36,20 +36,24 @@ button,input,select{font:inherit}button{cursor:pointer}
 .top-actions{display:flex;gap:8px}.icon-btn,.ghost-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:40px;min-height:39px;padding:8px 11px;border:1px solid #174b76;background:linear-gradient(145deg,#091a2b,#030912);color:#9fc8e3;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px));transition:.2s}
 .icon-btn:hover,.ghost-btn:hover{color:var(--cyan2);border-color:var(--cyan);box-shadow:0 0 15px #008cff44}
 .shell{position:relative;z-index:1;max-width:1400px;margin:auto;padding:0 clamp(22px,3.5vw,48px) 58px}
-.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(260px,.6fr);align-items:center;gap:24px;min-height:315px;margin:28px 0 18px;padding:clamp(24px,4.5vw,56px);overflow:hidden;border:1px solid #17629c;background:radial-gradient(ellipse at 78% 45%,#064b8155,transparent 38%),linear-gradient(112deg,#030912 0%,#06172a 52%,#04101d 100%);box-shadow:0 0 0 1px #006dff22,0 0 28px #006dff27,inset 0 0 44px #006dff0c,var(--shadow);clip-path:polygon(0 20px,20px 0,calc(100% - 55px) 0,100% 55px,100% calc(100% - 18px),calc(100% - 18px) 100%,18px 100%,0 calc(100% - 18px))}
+.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);align-items:center;gap:30px;min-height:340px;margin:28px 0 18px;padding:clamp(24px,4.5vw,56px);overflow:hidden;border:1px solid #17629c;background:radial-gradient(ellipse at 78% 45%,#064b8155,transparent 38%),linear-gradient(112deg,#030912 0%,#06172a 52%,#04101d 100%);box-shadow:0 0 0 1px #006dff22,0 0 28px #006dff27,inset 0 0 44px #006dff0c,var(--shadow);clip-path:polygon(0 20px,20px 0,calc(100% - 55px) 0,100% 55px,100% calc(100% - 18px),calc(100% - 18px) 100%,18px 100%,0 calc(100% - 18px))}
 .hero:before{content:"";position:absolute;inset:8px;z-index:-1;pointer-events:none;border:1px solid #17609a66;clip-path:polygon(0 14px,14px 0,calc(100% - 42px) 0,100% 42px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px))}
 .hero:after{content:"";position:absolute;z-index:-1;right:8%;top:-100px;width:370px;height:500px;opacity:.45;pointer-events:none;background:repeating-linear-gradient(115deg,transparent 0 24px,#087cff0a 25px 26px,transparent 27px 45px);transform:skew(-13deg);mask-image:linear-gradient(transparent,#000 28%,#000 70%,transparent)}
 .hero-copy{position:relative;z-index:1}.eyebrow,.section-kicker{color:#43bfff;font-size:9px;font-weight:800;letter-spacing:2.8px;text-transform:uppercase;text-shadow:0 0 12px #008cff55}
-.hero h1{margin:15px 0 13px;max-width:720px;color:#bdd5e8;font:900 clamp(46px,8vw,88px)/.88 'Barlow Condensed',sans-serif;letter-spacing:1.3px;text-transform:uppercase;text-shadow:0 2px 20px #0069bb55}
+.hero h1{margin:17px 0 16px;max-width:760px;color:#d0e2ef;font:900 clamp(50px,8.5vw,96px)/.86 'Barlow Condensed',sans-serif;letter-spacing:1.3px;text-transform:uppercase;text-shadow:0 2px 20px #0069bb55}
 .hero h1 span{color:#3dbbff;text-shadow:0 0 9px #27aaff,0 0 25px #007bffb0,0 0 48px #006dff55}
-.hero p{max-width:610px;margin:0;color:#87a9c4;font-size:13px;line-height:1.85}
-.hero-facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.hero-fact{display:flex;align-items:center;gap:8px;padding:8px 11px;border:1px solid #16456f;background:#04101d9c;color:#81b4d7;font-size:9px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}
-.hero-fact .ui-icon{color:var(--cyan);width:15px;height:15px}
-.hero-art{position:relative;display:grid;place-items:center;min-height:220px;z-index:1}
-.tower-orbit{position:relative;width:min(100%,270px);height:240px;display:grid;place-items:center}
+.hero p{max-width:640px;margin:0;color:#91aec5;font-size:13px;line-height:1.9}
+.hero-signal{position:relative;display:flex;align-items:center;gap:0;width:min(430px,92%);height:24px;margin-top:23px;opacity:.86}
+.hero-signal-track{position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,#1b70a8 0%,#2cbcff 48%,#1b70a855 86%,transparent 100%);box-shadow:0 0 8px #078cff55}
+.hero-signal-node{position:absolute;top:50%;width:7px;height:7px;border:1px solid #83ddff;background:#0a4b78;box-shadow:0 0 8px #22baff,0 0 17px #087cff88;transform:translate(-50%,-50%);animation:heroSignalPulse 3.8s ease-in-out infinite}
+.hero-signal .node-one{left:13%}.hero-signal .node-two{left:49%;width:9px;height:9px;animation-delay:1.2s}.hero-signal .node-three{left:83%;width:5px;height:5px;animation-delay:2.3s}
+.hero-signal-end{position:absolute;right:7%;top:50%;width:30px;height:5px;border-top:1px solid #48bfff;border-bottom:1px solid #48bfff55;transform:translateY(-50%);opacity:.72}
+@keyframes heroSignalPulse{0%,100%{opacity:.45;scale:.78}50%{opacity:1;scale:1.18}}
+.hero-art{position:relative;display:grid;place-items:center;min-height:270px;z-index:1}
+.tower-orbit{position:relative;width:min(100%,300px);height:270px;display:grid;place-items:center}
 .tower-orbit:before,.tower-orbit:after{content:"";position:absolute;border:1px solid #168eea66;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 18px #007bff30}
-.tower-orbit:before{width:225px;height:90px}.tower-orbit:after{width:175px;height:205px;transform:rotate(32deg);border-color:#1aaaff38}
-.tower-svg{width:118px;height:205px;filter:drop-shadow(0 0 9px #087cffaa) drop-shadow(0 0 26px #007bff77);animation:towerFloat 5s ease-in-out infinite}
+.tower-orbit:before{width:250px;height:100px}.tower-orbit:after{width:195px;height:225px;transform:rotate(32deg);border-color:#1aaaff38}
+.tower-svg{width:130px;height:225px;filter:drop-shadow(0 0 9px #087cffaa) drop-shadow(0 0 26px #007bff77);animation:towerFloat 5s ease-in-out infinite}
 .orbit-node{position:absolute;width:7px;height:7px;border-radius:50%;background:#76dfff;box-shadow:0 0 9px #2bbcff,0 0 22px #087cff;animation:nodePulse 2s infinite}.node-a{top:24px;left:54px}.node-b{right:32px;top:75px;animation-delay:.6s}.node-c{bottom:28px;left:67px;animation-delay:1.1s}
 @keyframes towerFloat{50%{transform:translateY(-7px)}}@keyframes nodePulse{50%{opacity:.35;transform:scale(.65)}}
 .nav-wrap{position:sticky;top:68px;z-index:25;display:flex;gap:5px;padding:7px;overflow-x:auto;scrollbar-width:thin;border:1px solid #16466e;background:#030a13ed;box-shadow:0 8px 28px #0008,0 0 18px #006dff12;backdrop-filter:blur(14px);clip-path:polygon(0 0,calc(100% - 17px) 0,100% 17px,100% 100%,0 100%)}
@@ -62,7 +66,7 @@ button,input,select{font:inherit}button{cursor:pointer}
 .mission-screen:before,.system-aside:before,.info-panel:before,.lore-panel:before,.lore-feature:before,.physical-card:before{content:"";position:absolute;left:0;top:0;width:58px;height:2px;background:linear-gradient(90deg,#53d7ff,#087cff);box-shadow:0 0 9px #00aaff,0 0 22px #007bff;z-index:2}
 .mission-screen{padding:clamp(18px,3vw,28px)}.mission-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid #123b60}.mission-label{display:flex;align-items:center;gap:11px;color:#8fc5e7;font:700 12px 'Barlow Condensed';letter-spacing:2px}.mission-icon{width:37px;height:37px;display:grid;place-items:center;border:1px solid #258ccb;color:#69d6ff;background:#04182b;box-shadow:0 0 14px #007bff36}.live-tag{display:inline-flex;align-items:center;gap:7px;color:#5da8d5;font:700 9px 'Barlow Condensed';letter-spacing:1.5px}.live-dot{width:6px;height:6px;border-radius:50%;background:#35bfff;box-shadow:0 0 8px #00aaff,0 0 15px #007bff;animation:nodePulse 1.8s infinite}
 .mission-screen h3{margin:21px 0 8px;color:#c7dfef;font:800 27px 'Barlow Condensed';letter-spacing:1.4px;text-transform:uppercase}.mission-screen>p{max-width:600px;color:#7f9fb8;font-size:12px;line-height:1.8;margin:0}.mission-objective{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin-top:22px;padding:13px 14px;border:1px solid #155080;background:linear-gradient(100deg,#062447,#041323);box-shadow:inset 0 0 22px #007bff12}.objective-title{color:#4dbfff;font:700 9px 'Barlow Condensed';letter-spacing:2px}.objective-text{margin-top:5px;color:#afc9dc;font-size:11px;line-height:1.6}.objective-code{color:#3e89ba;font:700 10px 'Barlow Condensed';letter-spacing:1.5px;white-space:nowrap}
-.system-aside{padding:20px}.aside-kicker{color:#4dbfff;font:700 9px 'Barlow Condensed';letter-spacing:2px}.system-aside h3{margin:8px 0 4px;color:#bcd7e9;font:800 23px 'Barlow Condensed';letter-spacing:1px}.system-aside p{margin:0;color:#718da5;font-size:11px;line-height:1.7}.module-progress{height:5px;margin-top:17px;background:#102b45;overflow:hidden}.module-progress span{display:block;width:50%;height:100%;background:linear-gradient(90deg,#087cff,#4bd0ff);box-shadow:0 0 12px #008cff;}
+.system-aside{padding:20px}.aside-kicker{color:#4dbfff;font:700 9px 'Barlow Condensed';letter-spacing:2px}.system-aside h3{margin:8px 0 4px;color:#bcd7e9;font:800 23px 'Barlow Condensed';letter-spacing:1px}.system-aside p{margin:0;color:#718da5;font-size:11px;line-height:1.7}.module-progress{height:5px;margin-top:17px;background:#102b45;overflow:hidden}.module-progress span{display:block;width:62.5%;height:100%;background:linear-gradient(90deg,#087cff,#4bd0ff);box-shadow:0 0 12px #008cff;}
 .module-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}.module-card{position:relative;min-height:112px;padding:15px 14px;border:1px solid #123d64;background:linear-gradient(145deg,#08182a,#030b15);color:#a9c9df;text-align:left;clip-path:polygon(0 11px,11px 0,100% 0,100% calc(100% - 11px),calc(100% - 11px) 100%,0 100%);transition:.2s}.module-card:hover{transform:translateY(-3px);border-color:#32baff;box-shadow:0 0 20px #007bff37,inset 0 0 20px #008cff16}.module-card .module-icon{display:grid;place-items:center;width:33px;height:33px;border:1px solid #175a89;background:#04172a;color:#53caff;margin-bottom:12px;box-shadow:0 0 12px #007bff2c}.module-card b{display:block;color:#b5d3e7;font:700 16px 'Barlow Condensed';letter-spacing:.7px}.module-card small{display:block;margin-top:4px;color:#62839e;font-size:9px;line-height:1.5}.module-card .module-status{position:absolute;right:10px;top:12px;color:#3c8bb9;font:700 8px 'Barlow Condensed';letter-spacing:1px}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 13px}.search{position:relative;flex:1;min-width:220px}.search .ui-icon{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:#3daee9;width:17px;height:17px}.search input{width:100%;height:40px;padding:10px 13px 10px 39px;border:1px solid #16466f;background:#030b15;color:#b9d5e8;outline:none;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}.search input::placeholder{color:#54728c}.search input:focus,select:focus{border-color:#36bfff;box-shadow:0 0 0 2px #008cff24,0 0 16px #007bff35}
 select{height:40px;min-width:150px;padding:9px 32px 9px 12px;border:1px solid #16466f;background:#030b15;color:#94b8d2;outline:none;border-radius:0;font-size:11px}.tool-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:9px 12px;border:1px solid #174d78;background:linear-gradient(145deg,#0b2035,#040c17);color:#8ebbd8;font-size:10px;font-weight:800;letter-spacing:.4px;transition:.2s;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px))}.tool-btn .ui-icon{width:15px;height:15px}.tool-btn:hover{border-color:#3bc4ff;color:#c2eaff;box-shadow:0 0 14px #007bff38}
@@ -130,8 +134,8 @@ body.quiet-mode{--glow:none}body.quiet-mode .brand-mark,body.quiet-mode .nav-btn
 /* Resposta rápida ao hover, foco e interação dos controles. */
 button,.physical-card,.module-card,.nav-btn,.icon-btn,.ghost-btn,.tool-btn,.card-share,.card-expand{transition-duration:.12s!important}
 @media(max-width:980px){.hero{grid-template-columns:1fr minmax(200px,.65fr)}.module-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bonus-grid{grid-template-columns:1fr}.bonus-box li{font-size:11px}}
-@media(max-width:720px){.card-top{min-height:86px;padding:14px 15px 49px}.card-controls{top:auto;bottom:9px;right:13px}.card-top .pills{margin-left:0}.topbar{height:60px}.brand{font-size:16px;letter-spacing:1.4px}.brand-mark{width:31px;height:31px}.nav-wrap{top:60px}.shell{padding-left:14px;padding-right:14px}.hero{grid-template-columns:1fr;min-height:0;padding:26px 20px 20px;margin-top:16px}.hero-art{min-height:150px}.tower-orbit{height:150px}.tower-svg{height:133px;width:85px}.tower-orbit:before{width:170px;height:60px}.tower-orbit:after{width:130px;height:130px}.hero h1{font-size:clamp(44px,13vw,65px)}.hero p{font-size:12px}.hero-facts{margin-top:15px}.nav-btn{padding:11px 12px;font-size:11px}.section-head{align-items:flex-start;flex-direction:column;margin-top:22px}.count{text-align:left}.dashboard-top{grid-template-columns:1fr}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.physical-grid{grid-template-columns:1fr}.lore-grid{grid-template-columns:1fr}.lore-index{font-size:8px}.lore-feature-title h3,.lore-panel-head h3{font-size:21px}.footer{flex-direction:column;line-height:1.7}.toolbar{gap:7px}.search{flex-basis:100%}.toolbar select{flex:1;min-width:0}.tool-btn{flex:1}.objective-code{font-size:8px}}
-@media(max-width:390px){.module-grid{grid-template-columns:1fr 1fr}.module-card{padding:12px 10px}.brand{font-size:14px}.hero-fact{font-size:8px}.mission-screen h3{font-size:23px}}
+@media(max-width:720px){.card-top{min-height:86px;padding:14px 15px 49px}.card-controls{top:auto;bottom:9px;right:13px}.card-top .pills{margin-left:0}.topbar{height:60px}.brand{font-size:16px;letter-spacing:1.4px}.brand-mark{width:31px;height:31px}.nav-wrap{top:60px}.shell{padding-left:14px;padding-right:14px}.hero{grid-template-columns:1fr;min-height:0;padding:26px 20px 20px;margin-top:16px}.hero-art{min-height:165px}.tower-orbit{height:165px}.tower-svg{height:145px;width:88px}.tower-orbit:before{width:180px;height:64px}.tower-orbit:after{width:142px;height:142px}.hero h1{font-size:clamp(44px,13vw,65px)}.hero p{font-size:12px}.hero-signal{margin-top:17px;width:88%}.nav-btn{padding:11px 12px;font-size:11px}.section-head{align-items:flex-start;flex-direction:column;margin-top:22px}.count{text-align:left}.dashboard-top{grid-template-columns:1fr}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.physical-grid{grid-template-columns:1fr}.lore-grid{grid-template-columns:1fr}.lore-index{font-size:8px}.lore-feature-title h3,.lore-panel-head h3{font-size:21px}.footer{flex-direction:column;line-height:1.7}.toolbar{gap:7px}.search{flex-basis:100%}.toolbar select{flex:1;min-width:0}.tool-btn{flex:1}.objective-code{font-size:8px}}
+@media(max-width:390px){.module-grid{grid-template-columns:1fr 1fr}.module-card{padding:12px 10px}.brand{font-size:14px}.hero-signal{width:86%}.mission-screen h3{font-size:23px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 /* RAÇAS // linhagens mestiças */
@@ -577,6 +581,189 @@ button,.physical-card,.module-card,.nav-btn,.icon-btn,.ghost-btn,.tool-btn,.card
 .share-capture-stage .trait-card-controls{display:none!important}
 
 
+
+/* Bestiário // sistema de encontros e registros de criaturas */
+.bestiary-toolbar{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:16px 0 12px}
+.bestiary-toolbar .search{flex:1 1 250px;min-width:210px}
+.bestiary-toolbar select{flex:1 1 145px;min-width:135px}
+.bestiary-toolbar .tool-btn{flex:0 0 auto}
+.bestiary-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 13px;color:#547b99;font:700 9px 'Barlow Condensed';letter-spacing:1.5px}
+.bestiary-meta strong{color:#65caff;font-weight:800}
+.bestiary-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:13px;align-items:start}
+.bestiary-card{--threat-color:#d7ae63;position:relative;min-width:0;overflow:hidden;contain:layout style;border:1px solid color-mix(in srgb,var(--threat-color) 38%,#15364d);background:radial-gradient(ellipse at 8% 0%,color-mix(in srgb,var(--threat-color) 9%,transparent),transparent 42%),linear-gradient(145deg,#07182a,#030a13 78%);box-shadow:0 8px 25px #0008,inset 0 0 22px color-mix(in srgb,var(--threat-color) 4%,transparent);clip-path:polygon(0 13px,13px 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%);transition:border-color .22s,box-shadow .22s}
+.bestiary-card:hover{border-color:color-mix(in srgb,var(--threat-color) 68%,#16405d);box-shadow:0 0 17px color-mix(in srgb,var(--threat-color) 13%,transparent),0 8px 25px #0009}
+.bestiary-top{position:relative;display:flex;align-items:center;gap:13px;min-height:91px;padding:15px 16px;border:0;border-bottom:1px solid color-mix(in srgb,var(--threat-color) 26%,#15364d);background:linear-gradient(90deg,color-mix(in srgb,var(--threat-color) 7%,#0a2034),transparent 72%);list-style:none;cursor:pointer}
+.bestiary-top::-webkit-details-marker{display:none}
+.bestiary-index{display:grid;place-items:center;align-self:stretch;flex:0 0 39px;color:color-mix(in srgb,var(--threat-color) 75%,#8cb0c9);border-right:1px solid color-mix(in srgb,var(--threat-color) 25%,#17344a);font:800 11px 'Barlow Condensed';letter-spacing:1px}
+.bestiary-emblem{display:grid;place-items:center;flex:0 0 56px;width:56px;height:56px;color:var(--threat-color);border:1px solid color-mix(in srgb,var(--threat-color) 50%,#18364b);background:linear-gradient(145deg,color-mix(in srgb,var(--threat-color) 13%,#0a1d30),#030a13);box-shadow:0 0 17px color-mix(in srgb,var(--threat-color) 16%,transparent),inset 0 0 12px color-mix(in srgb,var(--threat-color) 8%,transparent);animation:bestiaryEmblemFloat 4.8s ease-in-out infinite}
+.bestiary-emblem .ui-icon{width:34px;height:34px;filter:drop-shadow(0 0 5px color-mix(in srgb,var(--threat-color) 48%,transparent))}
+@keyframes bestiaryEmblemFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.bestiary-card[data-bestiary-id="diabrete"] .bestiary-emblem{box-shadow:0 0 19px color-mix(in srgb,var(--threat-color) 25%,transparent),inset 0 0 14px color-mix(in srgb,var(--threat-color) 13%,transparent)}
+.bestiary-card[data-bestiary-id="diabrete"] .bestiary-emblem .ui-icon{animation:diabreteEmblemPulse 3.6s ease-in-out infinite}
+@keyframes diabreteEmblemPulse{0%,100%{transform:translateY(0) scale(1);filter:drop-shadow(0 0 4px currentColor)}50%{transform:translateY(-1.5px) scale(1.055);filter:drop-shadow(0 0 8px currentColor)}}
+.bestiary-heading{display:flex;flex:1 1 auto;min-width:0;flex-direction:column;gap:4px}
+.bestiary-kicker{color:var(--threat-color);font:800 9px 'Barlow Condensed';letter-spacing:1.8px;text-transform:uppercase}
+.bestiary-heading h3{margin:0;color:#c5dfef;font:800 25px/1.05 'Barlow Condensed';letter-spacing:.7px}
+.bestiary-origin-short{display:inline-flex;align-items:center;gap:6px;color:#7698b2;font-size:10px;line-height:1.4}
+.bestiary-origin-short .ui-icon{width:12px;height:12px;color:#80c99a}
+.bestiary-tags{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap;max-width:230px}
+.bestiary-tag{display:inline-flex;align-items:center;gap:5px;padding:5px 7px;border:1px solid #1a4562;background:#061729;color:#8eb7d0;font:800 8px 'Barlow Condensed';letter-spacing:.8px;text-transform:uppercase;white-space:nowrap}
+.bestiary-tag .ui-icon{width:12px;height:12px}
+.bestiary-tag.threat{border-color:color-mix(in srgb,var(--threat-color) 48%,#17364b);background:color-mix(in srgb,var(--threat-color) 9%,#061321);color:var(--threat-color);box-shadow:inset 0 0 10px color-mix(in srgb,var(--threat-color) 7%,transparent)}
+.bestiary-card-controls{display:flex;align-items:center;gap:8px;flex:0 0 auto;margin-left:4px}
+.bestiary-card .card-expand{color:var(--threat-color)}
+.bestiary-card .card-expand:hover{color:color-mix(in srgb,var(--threat-color) 70%,white);filter:drop-shadow(0 0 6px color-mix(in srgb,var(--threat-color) 62%,transparent))}
+.bestiary-card[open] .expand-mark{background:color-mix(in srgb,var(--threat-color) 18%,#061421);border-color:color-mix(in srgb,var(--threat-color) 76%,#173249);box-shadow:0 0 9px color-mix(in srgb,var(--threat-color) 25%,transparent);transform:rotate(45deg)}
+.bestiary-body{padding:16px;background:linear-gradient(145deg,color-mix(in srgb,var(--threat-color) 3%,#061321),#030a13 70%)}
+.bestiary-body-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--threat-color) 22%,#15344a);color:var(--threat-color);font:800 9px 'Barlow Condensed';letter-spacing:1.6px}
+.bestiary-body-head span:last-child{color:#4f7897;font-size:8px}
+.bestiary-description{margin-bottom:13px;padding:14px 15px;border:1px solid #153b57;background:linear-gradient(110deg,#071a2c,#030b15);box-shadow:inset 0 0 18px #007bff08}
+.bestiary-panel-title{display:flex;align-items:center;gap:7px;margin:0 0 10px;color:var(--threat-color);font:800 12px 'Barlow Condensed';letter-spacing:1.1px;text-transform:uppercase}
+.bestiary-panel-title .ui-icon{width:15px;height:15px}
+.bestiary-description p{margin:0;color:#91abc0;font-size:11px;line-height:1.85;overflow-wrap:anywhere}
+.bestiary-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.bestiary-stat{display:flex;align-items:center;gap:9px;min-width:0;padding:10px;border:1px solid #143b58;background:linear-gradient(145deg,#07192b,#030b15);box-shadow:inset 0 0 12px #008cff08}
+.bestiary-stat-icon{display:grid;place-items:center;flex:0 0 27px;width:27px;height:27px;color:#61c8f4;border:1px solid #174b70;background:#06182a}
+.bestiary-stat-icon .ui-icon{width:16px;height:16px}
+.bestiary-stat-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.bestiary-stat-copy small{color:#63839c;font:800 8px 'Barlow Condensed';letter-spacing:.8px;text-transform:uppercase}
+.bestiary-stat-copy strong{color:#c0d9e9;font:800 15px 'Barlow Condensed';overflow-wrap:anywhere}
+.bestiary-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:12px}
+.bestiary-panel{min-width:0;padding:13px;border:1px solid #153b57;background:linear-gradient(145deg,#061629,#030a13);box-shadow:inset 0 0 16px #007bff08}
+.bestiary-value-list{display:grid;gap:7px}
+.bestiary-value-row{display:flex;align-items:center;gap:8px;min-width:0;padding:7px 8px;border:1px solid #102f48;background:#04101d;color:#8ca9bf;font-size:10px}
+.bestiary-value-row>.ui-icon{flex:0 0 15px;width:15px;height:15px;color:#56bde9}
+.bestiary-value-row strong{margin-left:auto;color:#c2dced;font:800 12px 'Barlow Condensed';text-align:right}
+.bestiary-defense-row{display:grid;grid-template-columns:minmax(72px,.8fr) repeat(2,minmax(0,1fr));gap:6px;align-items:center;padding:7px 8px;border:1px solid #102f48;background:#04101d;color:#8ca9bf;font-size:9px}
+.bestiary-defense-row>span:first-child{display:flex;align-items:center;gap:5px;min-width:0}
+.bestiary-defense-row .ui-icon{width:13px;height:13px;flex:0 0 13px;color:#56bde9}
+.bestiary-defense-row strong{color:#c1d9e9;font:800 10px 'Barlow Condensed';text-align:right;white-space:nowrap}
+.bestiary-defense-row em{font-style:normal;color:#64849d}
+.bestiary-resistance-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:9px}
+.bestiary-resistance{padding:9px;border:1px solid #14354e;background:#04101d;color:#8ca9bf;font-size:10px;line-height:1.5}
+.bestiary-resistance strong{display:flex;align-items:center;gap:6px;margin-bottom:4px;color:#70c99a;font:800 9px 'Barlow Condensed';letter-spacing:.8px;text-transform:uppercase}
+.bestiary-resistance.weakness strong{color:#e28b78}
+.bestiary-resistance .ui-icon{width:13px;height:13px}
+.bestiary-abilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.bestiary-ability{position:relative;min-width:0;padding:12px;border:1px solid color-mix(in srgb,var(--threat-color) 23%,#15364d);background:linear-gradient(145deg,color-mix(in srgb,var(--threat-color) 5%,#071729),#030a13);overflow:hidden}
+.bestiary-ability:before{content:"";position:absolute;top:0;left:0;width:34px;height:1px;background:var(--threat-color);box-shadow:0 0 8px var(--threat-color)}
+.bestiary-ability h5{margin:0 0 7px;color:#c0d9e9;font:800 14px 'Barlow Condensed';letter-spacing:.3px}
+.bestiary-ability p{margin:0;color:#88a5bb;font-size:10px;line-height:1.7;overflow-wrap:anywhere}
+.bestiary-ability-type{display:inline-flex;align-items:center;gap:5px;margin-top:9px;color:var(--threat-color);font:800 8px 'Barlow Condensed';letter-spacing:1.1px;text-transform:uppercase}
+.bestiary-ability-type .ui-icon{width:12px;height:12px}
+.bestiary-empty{grid-column:1/-1}
+@media(max-width:900px){.bestiary-stat-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bestiary-abilities{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.bestiary-toolbar .search{flex-basis:100%}.bestiary-toolbar select{flex:1 1 30%;min-width:0}.bestiary-toolbar .tool-btn{flex:1 1 auto}.bestiary-top{flex-wrap:wrap;gap:9px;padding:13px}.bestiary-index{align-self:stretch;flex-basis:28px}.bestiary-emblem{width:49px;height:49px;flex-basis:49px}.bestiary-emblem .ui-icon{width:30px;height:30px}.bestiary-heading{flex-basis:calc(100% - 100px)}.bestiary-heading h3{font-size:22px}.bestiary-tags{order:4;max-width:none;justify-content:flex-start;flex:1 1 auto;padding-left:37px}.bestiary-card-controls{margin-left:auto}.bestiary-body{padding:12px}.bestiary-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bestiary-detail-grid{grid-template-columns:1fr}.bestiary-abilities{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.bestiary-toolbar select{flex-basis:calc(50% - 5px)}.bestiary-toolbar #bestiaryThreatFilter{flex-basis:100%}.bestiary-meta{align-items:flex-start;flex-direction:column;gap:4px}.bestiary-top{gap:8px}.bestiary-heading{flex-basis:calc(100% - 92px)}.bestiary-tags{padding-left:0}.bestiary-abilities{grid-template-columns:1fr}.bestiary-defense-row{grid-template-columns:minmax(66px,.8fr) repeat(2,minmax(0,1fr));padding:7px 5px}.bestiary-stat{padding:8px}.bestiary-stat-copy strong{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.bestiary-emblem{animation:none}}
+
+
+/* Introdução expandida: identidade própria para cada registro. */
+.lore-sigil{position:relative;overflow:hidden;flex:0 0 48px;width:48px;height:48px;border-color:#2389bd;background:linear-gradient(145deg,#0a3553,#04101d);color:#72d9ff;box-shadow:0 0 14px #007bff3b,inset 0 0 14px #0a8fff23;transition:box-shadow .35s,border-color .35s}
+.lore-sigil .ui-icon{width:25px;height:25px;stroke-width:1.65;transform-origin:center;filter:drop-shadow(0 0 4px currentColor)}
+.lore-sigil--tower{color:#66d5ff}.lore-sigil--tower .ui-icon{animation:introTowerPulse 5.8s ease-in-out infinite}
+.lore-sigil--climber{color:#8dd8ff}.lore-sigil--climber .ui-icon{animation:introClimberRise 4.6s ease-in-out infinite}
+.lore-sigil--hybrid{color:#b39bff}.lore-sigil--hybrid .ui-icon{animation:introHybridWave 5.2s ease-in-out infinite}
+.lore-sigil--ruin{color:#e1b875;border-color:#806442;background:linear-gradient(145deg,#3a2b19,#100d0a);box-shadow:0 0 14px #b6812b35,inset 0 0 14px #bf8b3823}.lore-sigil--ruin .ui-icon{animation:introRuinPulse 5s ease-in-out infinite}
+.lore-sigil--shop{color:#70d9b3;border-color:#267e68;background:linear-gradient(145deg,#0b3b35,#041410);box-shadow:0 0 14px #00ad7b35,inset 0 0 14px #16a77b23}.lore-sigil--shop .ui-icon{animation:introShopBob 4.2s ease-in-out infinite}
+.lore-sigil--rank{color:#ff9b76;border-color:#984f46;background:linear-gradient(145deg,#3a1b22,#14090d);box-shadow:0 0 14px #d64a5935,inset 0 0 14px #d64a5923}.lore-sigil--rank .ui-icon{animation:introRankBeat 3.8s ease-in-out infinite}
+@keyframes introTowerPulse{0%,100%{transform:translateY(0) scale(1);filter:drop-shadow(0 0 3px currentColor)}50%{transform:translateY(-2px) scale(1.055);filter:drop-shadow(0 0 8px currentColor)}}
+@keyframes introClimberRise{0%,100%{transform:translate(0,1px)}25%{transform:translate(1px,-1px)}50%{transform:translate(0,-2px)}75%{transform:translate(-1px,-1px)}}
+@keyframes introHybridWave{0%,100%{transform:rotate(-5deg) scale(.98)}50%{transform:rotate(5deg) scale(1.04)}}
+@keyframes introRuinPulse{0%,100%{transform:scale(1);filter:drop-shadow(0 0 2px currentColor)}50%{transform:scale(1.08);filter:drop-shadow(0 0 8px currentColor)}}
+@keyframes introShopBob{0%,100%{transform:translateY(0)}35%{transform:translateY(-2px)}70%{transform:translateY(1px)}}
+@keyframes introRankBeat{0%,100%{transform:scale(1)}35%{transform:scale(1.1)}55%{transform:scale(.98)}}
+.legacy-party-note,.shop-stock-note{margin-top:15px}
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:17px}
+.rank-card{position:relative;min-width:0;padding:13px 13px 14px;border:1px solid color-mix(in srgb,var(--rank-color) 36%,#173047);border-left:2px solid var(--rank-color);background:linear-gradient(145deg,color-mix(in srgb,var(--rank-color) 9%,#071524),#030a13 78%);box-shadow:inset 0 0 18px color-mix(in srgb,var(--rank-color) 6%,transparent);clip-path:polygon(0 9px,9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%);transition:transform .28s ease,border-color .28s,box-shadow .28s}
+.rank-card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--rank-color) 68%,#173047);box-shadow:0 7px 20px #0005,inset 0 0 22px color-mix(in srgb,var(--rank-color) 10%,transparent)}
+.rank-card-head{display:grid;grid-template-columns:30px 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;margin-bottom:9px}
+.rank-sigil{grid-row:1/3;display:grid;place-items:center;width:30px;height:30px;color:var(--rank-color);border:1px solid color-mix(in srgb,var(--rank-color) 40%,#173047);background:color-mix(in srgb,var(--rank-color) 9%,#071524);box-shadow:0 0 10px color-mix(in srgb,var(--rank-color) 12%,transparent)}
+.rank-sigil .ui-icon{width:19px;height:19px}
+.rank-number{color:color-mix(in srgb,var(--rank-color) 82%,#a9c2d5);font:700 8px 'Barlow Condensed';letter-spacing:1.6px}
+.rank-card h4{margin:1px 0 0;color:var(--rank-color);font:800 16px 'Barlow Condensed';letter-spacing:.7px}
+.rank-card p{margin:0;color:#8ca7ba;font-size:10px;line-height:1.75}
+.rank-card em{color:#c6d8e5}
+.rank-card--apocalypse{background:radial-gradient(ellipse at 50% 0%,#8f15352b,transparent 65%),linear-gradient(145deg,#220d19,#09070c 78%);box-shadow:inset 0 0 24px #c01c3a18,0 0 17px #b8173420}
+@media(max-width:900px){.rank-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rank-grid{grid-template-columns:1fr}.rank-card{padding:14px}.rank-card p{font-size:11px}}
+@media(max-width:720px){.lore-academy-record,.lore-guilds-record{grid-column:1/-1}.lore-academy-record p,.lore-guilds-record p{font-size:11px;line-height:1.8}}
+/* Novos registros de arquitetura e exploração dos andares. */
+.lore-structure-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:13px 0}
+.lore-record-card{min-width:0;align-self:stretch;background:radial-gradient(ellipse at 92% 0%,#0a47782b,transparent 48%),linear-gradient(145deg,#071729,#030a13 78%);transition:border-color .25s,box-shadow .25s,transform .25s}
+.lore-record-card:hover{border-color:#267bb1;box-shadow:0 0 18px #087cff1c,0 12px 32px #0009,inset 0 0 26px #087cff0d;transform:translateY(-2px)}
+.lore-record-card .lore-index{margin-bottom:13px}
+.lore-record-card .lore-panel-head{margin-bottom:12px}
+.lore-record-card .lore-panel-head h3{font-size:22px}
+.lore-record-card p{font-size:10.5px;line-height:1.8}
+.lore-sigil .ui-icon{transform-box:fill-box;transform-origin:center}
+.lore-sigil--leveldesign .ui-icon{animation:loreLevelPulse 4.8s ease-in-out infinite}
+.lore-sigil--challenge .ui-icon{animation:loreChallengeOpen 4.2s ease-in-out infinite}
+.lore-sigil--miniboss .ui-icon{animation:loreMiniThreat 3.7s ease-in-out infinite}
+.lore-sigil--relic .ui-icon{animation:loreRelicGlow 4.5s ease-in-out infinite}
+.lore-sigil--safe .ui-icon{animation:loreSafePulse 5.2s ease-in-out infinite}
+.lore-sigil--floorboss .ui-icon{animation:loreBossBeat 3.2s ease-in-out infinite}
+.lore-sigil--dungeon .ui-icon{animation:loreDungeonShift 6s ease-in-out infinite}
+.lore-sigil--mainquest .ui-icon{animation:loreQuestTick 4.4s ease-in-out infinite}
+.lore-sigil--sidequest .ui-icon{animation:loreSideBranch 5.1s ease-in-out infinite}
+.lore-sigil--shared .ui-icon{animation:loreCityRise 4.8s ease-in-out infinite}
+.lore-sigil--apocalypse .ui-icon{animation:loreApocalypsePulse 5.4s ease-in-out infinite}
+.lore-sigil--hidden .ui-icon{animation:loreHiddenReveal 4.6s ease-in-out infinite}
+.lore-sigil--ranker{color:#73d1ff;border-color:#246b98;background:linear-gradient(145deg,#0a3551,#04101d)}
+.lore-sigil--ranker .ui-icon{animation:loreRankerClimb 4.8s ease-in-out infinite}
+.lore-sigil--master{color:#a8c7dd;border-color:#486b83;background:linear-gradient(145deg,#152c40,#07111c)}
+.lore-sigil--master .ui-icon{animation:loreMasterGuide 5.4s ease-in-out infinite}
+.lore-sigil--manager{color:#7fd9c1;border-color:#267b70;background:linear-gradient(145deg,#0a3938,#041310)}
+.lore-sigil--manager .ui-icon{animation:loreManagerTurn 5.2s ease-in-out infinite}
+.lore-sigil--stream{color:#83baff;border-color:#315eaa;background:linear-gradient(145deg,#152b5a,#070d20)}
+.lore-sigil--stream .ui-icon{animation:loreStreamScan 5.8s ease-in-out infinite}
+.lore-sigil--pantheon{color:#c0a0ff;border-color:#66449e;background:linear-gradient(145deg,#302052,#100b20)}
+.lore-sigil--pantheon .ui-icon{animation:lorePantheonOrbit 7s ease-in-out infinite}
+.lore-sigil--academy{color:#e0c27a;border-color:#8a6a32;background:linear-gradient(145deg,#3a2d16,#100e0a);box-shadow:0 0 16px #b38a383b,inset 0 0 15px #b98e3824}
+.lore-sigil--academy .ui-icon{animation:loreAcademySeal 5.6s ease-in-out infinite}
+.lore-sigil--guilds{color:#e3a66f;border-color:#87532d;background:linear-gradient(145deg,#392514,#100c08)}
+.lore-sigil--guilds .ui-icon{animation:loreGuildsLink 5.1s ease-in-out infinite}
+.lore-society-grid{margin-top:13px}
+.lore-academy-record{grid-column:1/-1;background:radial-gradient(ellipse at 50% 0%,#6b4d1c33,transparent 62%),linear-gradient(145deg,#1a170f,#030a13 78%);border-color:#6e552e}
+.lore-academy-record:before{background:linear-gradient(90deg,#f2d18a,#8d682d);box-shadow:0 0 9px #d6a94b,0 0 22px #8d682d}
+.lore-academy-record .lore-index span,.lore-academy-record .lore-feature-title small{color:#d4b16c}
+.lore-academy-record .lore-feature-title h3{color:#e4d2a7}
+.lore-guilds-record{grid-column:1/-1;background:radial-gradient(ellipse at 92% 0%,#8b4d202b,transparent 48%),linear-gradient(145deg,#1b140f,#030a13 78%)}
+@keyframes loreRankerClimb{0%,100%{transform:translate(0,1px)}30%{transform:translate(1px,-2px)}58%{transform:translate(-1px,-3px)}78%{transform:translate(1px,-1px)}}
+@keyframes loreMasterGuide{0%,100%{transform:translateY(0)}35%{transform:translateY(-2px)}55%{transform:translateY(-2px) rotate(-3deg)}75%{transform:translateY(0) rotate(2deg)}}
+@keyframes loreManagerTurn{0%,100%{transform:rotate(0) scale(1)}28%{transform:rotate(-4deg) scale(1.03)}56%{transform:rotate(4deg) scale(1.03)}78%{transform:rotate(0) scale(1)}}
+@keyframes loreStreamScan{0%,100%{transform:scale(1);filter:drop-shadow(0 0 2px currentColor)}25%{transform:scale(1.05);filter:drop-shadow(0 0 6px currentColor)}50%{transform:translateY(-1px) scale(1)}75%{transform:translateY(1px) scale(.98)}}
+@keyframes lorePantheonOrbit{0%,100%{transform:rotate(0) scale(1)}33%{transform:rotate(5deg) scale(1.04)}66%{transform:rotate(-5deg) scale(1.04)}}
+@keyframes loreAcademySeal{0%,100%{transform:translateY(0) scale(1)}40%{transform:translateY(-2px) scale(1.05)}65%{transform:translateY(0) scale(.98)}}
+@keyframes loreGuildsLink{0%,100%{transform:translateY(0)}30%{transform:translateY(-1px) rotate(-3deg)}60%{transform:translateY(1px) rotate(3deg)}}
+@keyframes loreLevelPulse{0%,100%{transform:scale(1);filter:drop-shadow(0 0 1px #42bfff)}50%{transform:scale(1.08);filter:drop-shadow(0 0 5px #42bfff)}}
+@keyframes loreChallengeOpen{0%,100%{transform:translateY(0) scaleY(1)}48%{transform:translateY(-2px) scaleY(1.08)}}
+@keyframes loreMiniThreat{0%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(-1px) rotate(-4deg)}55%{transform:translateX(1px) rotate(4deg)}
+}
+@keyframes loreRelicGlow{0%,100%{transform:scale(.94);filter:drop-shadow(0 0 1px currentColor)}50%{transform:scale(1.08);filter:drop-shadow(0 0 6px currentColor)}}
+@keyframes loreSafePulse{0%,100%{transform:scale(1);opacity:.88}50%{transform:scale(1.06);opacity:1}}
+@keyframes loreBossBeat{0%,100%{transform:scale(1)}12%{transform:scale(1.1)}24%{transform:scale(.98)}36%{transform:scale(1.05)}}
+@keyframes loreDungeonShift{0%,100%{transform:rotate(0) scale(1)}30%{transform:rotate(-3deg) scale(1.04)}65%{transform:rotate(3deg) scale(1.04)}}
+@keyframes loreQuestTick{0%,100%{transform:translateY(0)}30%{transform:translateY(-2px)}45%{transform:translateY(0)}}
+@keyframes loreSideBranch{0%,100%{transform:rotate(0)}30%{transform:rotate(5deg)}60%{transform:rotate(-4deg)}}
+@keyframes loreCityRise{0%,100%{transform:translateY(1px)}50%{transform:translateY(-2px)}}
+@keyframes loreApocalypsePulse{0%,100%{transform:scale(1);filter:drop-shadow(0 0 1px currentColor)}45%{transform:scale(1.1);filter:drop-shadow(0 0 7px currentColor)}60%{transform:scale(.98)}}
+@keyframes loreHiddenReveal{0%,100%{transform:scale(1);opacity:.72}45%{transform:scale(1.09);opacity:1;filter:drop-shadow(0 0 6px currentColor)}}
+.level-split-flow{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);align-items:center;gap:10px;margin-top:18px;padding:13px;border:1px solid #17476d;background:linear-gradient(100deg,#04111f,#071d31 50%,#04111f)}
+.level-split-node{display:flex;align-items:center;gap:11px;min-width:0;padding:10px;border:1px solid #1b527c;background:#061629}
+.level-split-icon{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;color:#5bcaff;border:1px solid #1f6694;background:#08233a;box-shadow:inset 0 0 12px #087cff18}
+.level-split-icon .ui-icon{width:20px;height:20px}
+.level-split-node>span:last-child{display:grid;gap:3px;min-width:0}
+.level-split-node small{color:#4b9bc8;font:800 8px 'Barlow Condensed';letter-spacing:1.4px}
+.level-split-node strong{color:#b9d8ec;font:800 12px 'Barlow Condensed';letter-spacing:.8px}
+.level-split-node em{color:#718da5;font-size:9px;font-style:normal}
+.level-split-divider{display:grid;place-items:center;color:#43bfff;filter:drop-shadow(0 0 5px #078cff66)}
+.level-split-divider .ui-icon{width:19px;height:19px}
+@media(max-width:900px){.lore-structure-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.lore-structure-grid{grid-template-columns:1fr}.lore-record-card{padding:17px}.level-split-flow{grid-template-columns:1fr;gap:7px}.level-split-divider{transform:rotate(90deg);height:15px}.level-split-node{padding:9px}.lore-record-card .lore-panel-head h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.lore-sigil .ui-icon{animation:none!important}.rank-card,.lore-record-card{transition:none}}
+
+
 </style>
 </head>
 <body>
@@ -593,10 +780,12 @@ button,.physical-card,.module-card,.nav-btn,.icon-btn,.ghost-btn,.tool-btn,.card
       <div class="eyebrow">TOWER SYSTEM // TERMINAL DE ACESSO DO ESCALADOR</div>
       <h1>A GRANDE<br><span>TORRE.</span></h1>
       <p>Um arquivo vivo sobre a estrutura dimensional, o Sistema e aqueles que desafiam seus andares. Consulte os registros, organize sua Party e prepare-se para a próxima ascensão.</p>
-      <div class="hero-facts">
-        <span class="hero-fact"><span id="heroFactTower"></span> Estrutura dimensional</span>
-        <span class="hero-fact"><span id="heroFactRecords"></span> 25 registros físicos · 18 linhagens · 110 traços</span>
-        <span class="hero-fact"><span id="heroFactStatus"></span> Sistema ativo</span>
+      <div class="hero-signal" aria-hidden="true">
+        <span class="hero-signal-track"></span>
+        <i class="hero-signal-node node-one"></i>
+        <i class="hero-signal-node node-two"></i>
+        <i class="hero-signal-node node-three"></i>
+        <span class="hero-signal-end"></span>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true"><div class="tower-orbit">
@@ -677,6 +866,59 @@ const ICONS = {
  categoryAnomalous:'<path d="M12 2 14 8l6-3-3 6 5 3-7 1-3 7-3-7-7-1 5-3-3-6 6 3 2-6Z"/><circle cx="12" cy="12" r="2"/>',
  classMark:'<path d="M7 3h10l4 5-9 13L3 8l4-5Z"/><path d="M7 3l5 18 5-18M3 8h18M9 8l3-5 3 5"/>',
  items:'<path d="m3 7 9-4 9 4-9 4-9-4Z"/><path d="M3 7v10l9 4 9-4V7M12 11v10M7.5 5l9 4"/>',
+ goblin:'<path d="M5 9 2 3l8 3 2-2 2 2 8-3-3 7"/><path d="M5 9c1-3 4-4 7-4s6 1 7 4l1 7c0 4-3 6-8 6s-8-2-8-6l1-7Z"/><path d="M7.5 12h2m5 0h2M8 17c2 2 6 2 8 0M10 15l2 2 2-2"/>',
+ nature:'<path d="M20 4C10 4 4 8 4 15c0 3 2 5 5 5 7 0 11-6 11-16Z"/><path d="M3 21c4-6 8-9 14-13M9 16l-1-5m6 1 4 1"/>',
+ demon:'<path d="M5 9 2 3l8 3 2-2 2 2 8-3-3 7"/><path d="M5 9c1-3 4-4 7-4s6 1 7 4l1 7c0 4-3 6-8 6s-8-2-8-6l1-7Z"/><path d="m8 13 2 1m6-1-2 1m-4 4 2-2 2 2"/>',
+ imp:'<path d="M6 9 3 2l8 4 1-2 1 2 8-4-3 7"/><path d="M6 8c1.5-2 4-3 6-3s4.5 1 6 3l1.5 8c.5 4-2.5 6-7.5 6s-8-2-7.5-6L6 8Z"/><path d="m7.5 12 3 1m6-1-3 1M9 16l2 3 2-3 2 3"/><path d="M17 18c3 1 5-.5 5-3.5 0-1-.4-1.8-1.2-2.5"/>',
+ hobgoblin:'<path d="M5.5 8 2.5 2.5 10 5.5 12 4l2 1.5 7.5-3L18.5 8"/><path d="M4.5 9.5c1.8-2.2 4.2-3.2 7.5-3.2s5.7 1 7.5 3.2l1.2 6.2c.8 4.2-2.8 6.8-8.7 6.8s-9.5-2.6-8.7-6.8l1.2-6.2Z"/><path d="M2 20c1.8-2.2 4.1-3.1 7-3.1h6c2.9 0 5.2.9 7 3.1M7 12.5l3 1.2m7-1.2-3 1.2M9 17l3 2 3-2"/><path d="M7 9.5 5.8 15m11.2-5.5 1.2 5.5"/>',
+ goblinKing:'<path d="M3 9 2 3l6 4 4-5 4 5 6-4-1 6-2 3H5L3 9Z"/><path d="M8 5.5 9 8m6-2.5L14 8M12 2v4"/><circle cx="12" cy="5" r="1"/><path d="M5 12c1.5-2 4-3 7-3s5.5 1 7 3l1 5c.5 3-2.5 5-8 5s-8.5-2-8-5l1-5Z"/><path d="m7 14 3 1m7-1-3 1M9 18l3 2 3-2M5 12l-2 5 4-1m12-4 2 5-4-1"/>',
+ goblinShaman:'<path d="M4 21 7 8l5-5 5 5 3 13"/><path d="M7 8c1.5 2 3.2 3 5 3s3.5-1 5-3M8 13l2 1m6-1-2 1M10 17l2 1 2-1"/><path d="M18 3c2 0 3 1 3 3-2 0-3-1-3-3Zm0 0c0 2-1 3-3 3 0-2 1-3 3-3Z"/><path d="M20 6v15m-2-2 2 2 2-2M5 12 2 10m3 5-3 2"/><circle cx="12" cy="14" r="1"/>' ,
+ mimic:'<path d="M3 7 5 4h14l2 3v12l-2 2H5l-2-2V7Z"/><path d="M3 8h18M7 8v4l2 3 3-2 3 2 2-3V8"/><path d="M8 11v2m8-2v2m-6 2 2 2 2-2"/><path d="M12 16c-1 2-2 3-2 4m2-4c1 2 2 3 2 4"/><path d="M5 4 7 2m12 2-2-2"/>' ,
+ head:'<circle cx="12" cy="7.5" r="4.2"/><path d="M4.5 21c.4-5 3-7.2 7.5-7.2s7.1 2.2 7.5 7.2Z"/>',
+ torso:'<path d="M8 3 4 6l-2 6 4 2 2-4v11h8V10l2 4 4-2-2-6-4-3-4 3-4-3Z"/><path d="M9 7h6"/>',
+ arm:'<path d="M7 3c2 0 3 2 3 4v4l5 4 3-2 3 3-6 5-8-6-2-5V6c0-2 1-3 2-3Z"/>',
+ leg:'<path d="M8 3h8l-1 8 4 9-4 1-5-8-2 8H4l2-11 2-7Z"/>',
+ magic:'<path d="m12 2 1.7 7.3L21 11l-7.3 1.7L12 20l-1.7-7.3L3 11l7.3-1.7L12 2Z"/><path d="m19 16 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/>',
+ physical:'<path d="M12 2 20 5v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V5l8-3Z"/><path d="m8 12 2.5 2.5L16 9"/>',
+ resistance:'<path d="M12 2 20 5v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V5l8-3Z"/><path d="M8 12h8"/>',
+ weakness:'<path d="M12 3 22 20H2L12 3Z"/><path d="M12 9v5m0 3h.01"/>',
+ threatPetulant:'<path d="M4 8 2 3l7 3 3-2 3 2 7-3-2 5"/><path d="M5 8c2-2 12-2 14 0l1 6c0 4-3 7-10 7S4 18 4 14l1-6Z"/><path d="M8 13h2m4 0h2M9 17l3-1 3 1"/>',
+ // Ícones narrativos da Introdução e da escala de ameaças.
+ towerArchive:'<path d="M12 2 5 7v14h14V7L12 2Z"/><path d="M8 21v-5h8v5M8 8h8M7 12h10M12 2v6M3 7l9-5 9 5M4 10h2m12 0h2"/><path d="m9 12 3-2 3 2"/>',
+ climber:'<path d="M4 21 10 15l4 2 6-8"/><circle cx="15" cy="5" r="2.5"/><path d="m13 8-3 4 4 2 2-4 3 2M10 12l-4 1-2 4M14 14l-1 6m4-9 4-2"/>',
+ hybrid:'<path d="M7 4c7 0 10 16 17 16M17 4C10 4 7 20 0 20" transform="translate(4 0)"/><path d="M8 7h8M7 12h10M8 17h8"/><circle cx="8" cy="7" r="1.5"/><circle cx="16" cy="17" r="1.5"/>',
+ ruin:'<path d="M4 21V10a8 8 0 0 1 16 0v11M2 21h20M7 21v-7l3-2 2 2 3-3 2 3v7"/><path d="m8 4 2 2-2 2m8-4-2 2 2 2M12 2v4"/>',
+ shop:'<path d="M3 10h18l-2-6H5l-2 6Z"/><path d="M5 10v10h14V10M3 10c0 2 3 3 4 0 1 3 4 3 5 0 1 3 4 3 5 0 1 3 4 2 4 0M9 20v-6h6v6"/><circle cx="17.5" cy="15" r="1.5"/>',
+ rank:'<path d="M4 20V13h4v7M10 20V8h4v12M16 20V3h4v17M2 21h20"/><path d="m5 9 4-3 4 1 6-5"/>',
+ rankInsect:'<path d="M12 8v9m-4-7-3-3m11 3 3-3m-11 7-3 3m11-3 3 3"/><ellipse cx="12" cy="12.5" rx="4" ry="6"/><circle cx="12" cy="5" r="2"/>',
+ rankPetulant:'<path d="M5 9 3 4l7 3 2-2 2 2 7-3-2 5"/><path d="M5 9c2-3 12-3 14 0l1 6c0 4-3 6-8 6s-8-2-8-6l1-6Z"/><path d="M8 13h2m4 0h2M9 17l3-1 3 1"/>',
+ rankAlgoz:'<path d="M12 3 15 8l6 1-4 5 1 6-6-3-6 3 1-6-4-5 6-1 3-5Z"/><path d="M9 12h6m-3-3v6"/>',
+ rankCommander:'<path d="M4 20V9l5 3 3-7 3 7 5-3v11Z"/><path d="M8 16h8M10 20v-4m4 4v-4"/>',
+ rankChampion:'<path d="M12 2 15 9l7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-7Z"/><path d="m9 13 2 2 4-4"/>',
+ rankKing:'<path d="m3 8 5 4 4-8 4 8 5-4-2 12H5L3 8Z"/><path d="M7 16h10m-5-12v4"/>',
+ rankWorld:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M5 7h14M5 17h14"/>',
+ rankExtinction:'<path d="M12 2 14 8l6-4-2 7 5 3-7 2-1 6-4-5-6 3 2-7-5-3 7-2 3-6Z"/><path d="M2 21 8 16m8-8 6-5"/>',
+ rankApocalypse:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-4 3-4 15 0 18m0-18c4 3 4 15 0 18M5 5l14 14M19 5 5 19"/><circle cx="12" cy="12" r="3"/>',
+ levelDesign:'<path d="M3 5h18v5H3zM3 14h18v5H3z"/><path d="M7 10v4m10-4v4M9 7.5h6M9 16.5h6"/><path d="m6 3-3 2 3 2m12 5 3 2-3 2"/>',
+ challengeFloor:'<path d="M4 21V8l8-5 8 5v13M8 21v-7h8v7"/><path d="M12 3v4m-8 1h16M2 21h20"/><path d="m17 4 3 2-3 2"/>',
+ miniBoss:'<path d="M5 10 3 5l6 2 3-3 3 3 6-2-2 5"/><path d="M5 10c1-3 13-3 14 0l1 6c0 4-3 6-8 6s-8-2-8-6l1-6Z"/><path d="M9 14h1m4 0h1M9 18l3-2 3 2"/><path d="m3 14-2 2m20-2 2 2"/>',
+ reliquary:'<path d="M3 10h18v11H3zM2 7h20v4H2z"/><path d="m12 2 2 3-2 3-2-3 2-3Z"/><path d="M12 11v9m-4-5 4-4 4 4"/>',
+ safeZone:'<path d="M12 2 21 6v6c0 5-3.8 8.4-9 10-5.2-1.6-9-5-9-10V6l9-4Z"/><path d="m6 14 6-6 6 6M8 14v4h8v-4"/>',
+ floorBoss:'<path d="M4 9 2 3l8 4 2-3 2 3 8-4-2 6"/><path d="M5 9c2-3 12-3 14 0l1 7c0 4-3 6-8 6s-8-2-8-6l1-7Z"/><path d="m9 14 2 1m4-1-2 1m-3 4 2-2 2 2"/>',
+ dungeon:'<path d="M3 3h18v18H3z"/><path d="M7 7h10v10H7zM7 12h5v5m5-10v5h-5m-9 0h4m6 5h4"/><path d="m12 3 0 4m9 5h-4M3 12h4m5 9v-4"/>',
+ mainQuest:'<path d="M6 3h12v18H6z"/><path d="M9 7h6M9 11h6m-6 4 2 2 4-4"/><path d="M4 6H3v15h12v-1"/>',
+ sideQuest:'<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 18h4a4 4 0 0 0 4-4V8M12 18h4"/><path d="m13 5 2-2 2 2"/>',
+ sharedFloor:'<path d="M3 21V9l5-4 5 4v12M13 21V5l4-2 4 2v16"/><path d="M6 12h2m-2 4h2m8-7h2m-2 4h2m-2 4h2M2 21h20"/><path d="M9 21v-4h2v4"/>',
+ floorApocalypse:'<circle cx="12" cy="12" r="9"/><path d="M12 3c-2 3-2 5 0 7s2 4 0 6-2 3 0 5"/><path d="M3 12h4m10 0h4M5.5 5.5l3 3m7 7 3 3m0-13-3 3m-7 7-3 3"/><path d="m12 1 1 3h-2l1-3Z"/>',
+ hiddenPiece:'<path d="M3 12s3.2-6 9-6 9 6 9 6-3.2 6-9 6-9-6-9-6Z"/><circle cx="12" cy="12" r="2.5"/><path d="M4 4 20 20M12 2v2m10 8h-2M2 12h2"/>',
+ // Novos símbolos da hierarquia e da sociedade de escaladores.
+ ranker:'<circle cx="12" cy="5" r="2.5"/><path d="m9 9-3 4 3 2 2-3 2 3 5-2-2-4M11 15l-2 6m5-6 2 6M3 3v18M3 3h5l-2 3 2 3H3"/><path d="m16 5 2-2 2 2m-2-2v6"/>',
+ floorMaster:'<path d="M3 21h18M5 21V11l7-5 7 5v10"/><path d="M9 21v-5h6v5M12 6V3m-3 2h6"/><circle cx="12" cy="3" r="1"/><path d="M4 11h16"/>',
+ floorManager:'<path d="M4 21h16M6 21V9l6-5 6 5v12"/><path d="M9 12h6M9 16h6"/><circle cx="12" cy="3" r="1.5"/><path d="M19 4v5m-2.5-2.5h5"/>',
+ stellarStream:'<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M8 22h8m-4-3v3"/><path d="m12 8 1.2 2.4 2.8.4-2 1.9.5 2.8-2.5-1.3-2.5 1.3.5-2.8-2-1.9 2.8-.4L12 8Z"/><circle cx="6.5" cy="8.5" r=".7"/><circle cx="18" cy="15" r=".7"/>',
+ pantheons:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="m10.8 7.2-4.4 8.5m7-8.5 4.4 8.5M7.5 18h9"/><path d="M12 1v1m-9 16H2m20 0h-1"/>',
+ academy:'<path d="m2 9 10-6 10 6-10 6L2 9Z"/><path d="M5 11v8m4-5v5m6-5v5m4-8v8M3 21h18"/><path d="M12 7v4m-2-2h4"/>',
+ guilds:'<path d="M3 20V7l5-3 5 3v13M13 20V5l4-2 4 2v15M2 20h20"/><path d="M6 10h3m-3 4h3m-3 4h3m6-8h4m-4 4h4m-4 4h4"/><path d="m8 3 4-2 4 2"/>',
 };
 function svgIcon(name, cls='ui-icon') { return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[name] || ICONS.circle}</svg>`; }
 const CATEGORY_ICON = {Adaptativo:'categoryAdaptive',Dominante:'categoryDominant',Cinético:'categoryKinetic',Fortificado:'categoryFortified',Especializado:'categorySpecialized',Anômalo:'categoryAnomalous'};
@@ -747,7 +989,7 @@ const pages = {
     <h3>PROTOCOLO DE ASCENSÃO INICIADO</h3><p>Os registros iniciais do Sistema foram liberados. Consulte a origem da Torre, conheça as características físicas disponíveis e prepare os próximos módulos da sua jornada.</p>
     <div class="mission-objective"><div><div class="objective-title">OBJETIVO ATUAL</div><div class="objective-text">Acessar os arquivos disponíveis e compreender os fundamentos da escalada dimensional.</div></div><div class="objective-code">TASK // 001</div></div>
    </article>
-   <aside class="system-aside"><div class="aside-kicker">REGISTRO DE SINCRONIZAÇÃO</div><h3>ARQUIVO DA TORRE</h3><p>Quatro módulos possuem registros consultáveis nesta versão. Os demais espaços permanecem reservados para futuras expansões do compêndio.</p><div class="module-progress"><span></span></div><div class="physical-meta"><span>CONTEÚDO LIBERADO</span><strong>04 / 08 MÓDULOS</strong></div><div class="status-line"><i class="live-dot"></i> SINCRONIZAÇÃO ESTÁVEL</div></aside>
+   <aside class="system-aside"><div class="aside-kicker">REGISTRO DE SINCRONIZAÇÃO</div><h3>ARQUIVO DA TORRE</h3><p>Cinco módulos possuem registros consultáveis nesta versão. Os demais espaços permanecem reservados para futuras expansões do compêndio.</p><div class="module-progress"><span></span></div><div class="physical-meta"><span>CONTEÚDO LIBERADO</span><strong>05 / 08 MÓDULOS</strong></div><div class="status-line"><i class="live-dot"></i> SINCRONIZAÇÃO ESTÁVEL</div></aside>
   </div>
   <div class="module-grid">
    <button class="module-card" data-go="introducao"><span class="module-status">OPEN</span><span class="module-icon">${svgIcon('tower')}</span><b>Introdução</b><small>Origem, Sistema e história da Torre</small></button>
@@ -756,7 +998,7 @@ const pages = {
    <button class="module-card" data-go="racas"><span class="module-status">OPEN</span><span class="module-icon">${svgIcon('races')}</span><b>Raças</b><small>18 linhagens e heranças exteriores</small></button>
    <button class="module-card" data-go="classes"><span class="module-status">LOCKED</span><span class="module-icon">${svgIcon('classMark')}</span><b>Classes</b><small>Tipos, arquétipos e habilidades</small></button>
    <button class="module-card" data-go="tracos"><span class="module-status">OPEN</span><span class="module-icon">${svgIcon('diamond')}</span><b>Traços</b><small>110 registros de características e particularidades</small></button>
-   <button class="module-card" data-go="bestiario"><span class="module-status">LOCKED</span><span class="module-icon">${svgIcon('book')}</span><b>Bestiário</b><small>Criaturas, ameaças e entidades da Torre</small></button>
+   <button class="module-card" data-go="bestiario"><span class="module-status">OPEN</span><span class="module-icon">${svgIcon('book')}</span><b>Bestiário</b><small>Criaturas, ameaças e entidades da Torre</small></button>
    <button class="module-card" data-go="itens"><span class="module-status">LOCKED</span><span class="module-icon">${svgIcon('items')}</span><b>Itens</b><small>Equipamentos, artefatos e recursos</small></button>
   </div>
  </section>`,
@@ -765,35 +1007,169 @@ const pages = {
   <div class="physical-meta"><span>REGISTROS AGRUPADOS POR RARIDADE · DO COMUM AO LENDÁRIO</span><strong>25 ARQUIVOS INDEXADOS</strong></div><div class="physical-grid" id="physicalGrid"></div></section>`,
  racas: () => racePage(),
  introducao: () => `<section class="section intro-section">
- <div class="section-head"><div><div class="section-kicker">WORLD DATABASE // ORIGEM E REGISTROS</div><h2>A Grande Torre</h2><div class="sub">O que se sabe sobre a estrutura, o Sistema e aqueles que ousam escalá-la.</div></div><div class="count">ARQUIVO HISTÓRICO // 04 REGISTROS</div></div>
- <div class="intro-search-row"><div class="search intro-search">${svgIcon('search')}<input id="loreSearchInput" type="search" placeholder="Pesquisar registros da Torre..." aria-label="Pesquisar registros da Torre"></div><span class="count" id="loreSearchCount">04 REGISTROS</span></div>
- <div class="lore-feature" data-lore-record><div class="lore-index">REGISTRO 001 <span>DOCUMENTADO</span></div><div class="lore-feature-title"><span class="lore-sigil">${svgIcon('tower')}</span><div><small>ANOMALIA PLANETÁRIA</small><h3>A GRANDE TORRE</h3></div></div>
+ <div class="section-head"><div><div class="section-kicker">WORLD DATABASE // ORIGEM E REGISTROS</div><h2>A Grande Torre</h2><div class="sub">O que se sabe sobre a estrutura, o Sistema e aqueles que ousam escalá-la.</div></div><div class="count">ARQUIVO HISTÓRICO // 25 REGISTROS</div></div>
+ <div class="intro-search-row"><div class="search intro-search">${svgIcon('search')}<input id="loreSearchInput" type="search" placeholder="Pesquisar registros da Torre..." aria-label="Pesquisar registros da Torre"></div><span class="count" id="loreSearchCount">25 REGISTROS</span></div>
+ <div class="lore-feature" data-lore-record><div class="lore-index">REGISTRO 001 <span>DOCUMENTADO</span></div><div class="lore-feature-title"><span class="lore-sigil lore-sigil--tower">${svgIcon('towerArchive')}</span><div><small>ANOMALIA PLANETÁRIA</small><h3>A GRANDE TORRE</h3></div></div>
  <p>Há pouco mais de um século, objetos estranhos — cilíndricos, alongados e de proporções titânicas — foram fincados na superfície do planeta como estacas de metal. Ao longo dos anos, estudos foram realizados ao redor dessas estruturas enigmáticas, chamadas de <strong>Torres</strong>. Elas não podiam ser destruídas ou movidas e, embora começassem em bases localizadas cerca de três quilômetros abaixo do solo, não apresentavam um fim visível. Observadas do espaço, sequer apareciam.</p>
  <p>Pequenos eventos sobrenaturais ocorriam em suas proximidades. Equipamentos e veículos paravam de funcionar, e as distorções se tornavam cada vez mais intensas conforme alguém subia. Pouco se descobriu nos primeiros dois anos — até que uma pessoa, sem qualquer equipamento especial, decidiu tentar escalar uma das estruturas usando apenas as próprias mãos.</p></div>
  <div class="lore-grid">
-  <article class="lore-panel" data-lore-record><div class="lore-panel-head"><span class="lore-sigil">${svgIcon('database')}</span><div><small>REGISTRO 002</small><h3>ESCALADORES</h3></div></div>
+  <article class="lore-panel" data-lore-record><div class="lore-panel-head"><span class="lore-sigil lore-sigil--climber">${svgIcon('climber')}</span><div><small>REGISTRO 002</small><h3>ESCALADORES</h3></div></div>
    <p>Não existe registro confiável sobre a identidade da primeira pessoa a escalar a Torre. Mas, após a primeira ascensão, qualquer indivíduo que entrasse na área de efeito da estrutura passava a visualizar uma <strong>tela de Sistema</strong>, apresentada no idioma que compreendesse.</p>
    <p>A primeira mensagem registrada foi simples e objetiva:</p>
    <div class="system-message"><div class="system-message-top"><span>${svgIcon('quest')} NOTIFICAÇÃO DO SISTEMA</span><i>REGISTRO 01</i></div><p>“O primeiro andar foi concluído, aguardando novos desafiantes.”</p><div class="system-record">1° ANDAR <span>•</span> 1° Azmult <span>(14 dias)</span></div></div>
    <p>Outras pessoas seguiram o exemplo e começaram a subir pelas extremidades da estrutura. Ao alcançar determinada altura, distorções dimensionais transportavam os escaladores para ambientes desconhecidos, nos quais o painel de Sistema era seu principal meio de orientação. Ainda era possível retornar ao mundo comum com o auxílio do próprio Sistema, levando consigo tudo aquilo que tivesse sido coletado.</p>
    <p>Os perigos eram desconhecidos, mas as descobertas também traziam possibilidades tecnológicas extraordinárias. A escalada tornou-se uma profissão reconhecida e valorizada. Em homenagem aos pioneiros, aqueles que desafiam a estrutura passaram a ser chamados de <strong>Escaladores</strong>.</p>
   </article>
-  <article class="lore-panel" data-lore-record><div class="lore-panel-head"><span class="lore-sigil">${svgIcon('layers')}</span><div><small>REGISTRO 003</small><h3>MESTIÇOS</h3></div></div>
+  <article class="lore-panel" data-lore-record><div class="lore-panel-head"><span class="lore-sigil lore-sigil--hybrid">${svgIcon('hybrid')}</span><div><small>REGISTRO 003</small><h3>MESTIÇOS</h3></div></div>
    <p>Ao longo de um século desde o surgimento da Torre, escaladores estabeleceram relações com raças originárias das dimensões exteriores. Os seres que habitam essas dimensões não possuem acesso ao Sistema de Escaladores e, por isso, não podem descer livremente entre os andares nem retornar à Terra.</p>
    <p>Entretanto, os descendentes da união entre escaladores e indivíduos dessas raças recebem os mesmos direitos de um escalador pleno. Assim surgiram os <strong>Mestiços</strong>: indivíduos nascidos fora da Torre, cuja herança sobrenatural concede habilidades relacionadas à sua linhagem.</p>
    <div class="system-note"><span class="note-sigil">${svgIcon('spark')}</span><p><strong>Herança dimensional</strong><br>As características e capacidades de cada mestiço variam conforme a proporção de genes externos presente em seu DNA.</p></div>
   </article>
  </div>
- <div class="lore-feature legacy-feature" data-lore-record><div class="lore-index">REGISTRO 004 <span>PROGRESSÃO</span></div><div class="lore-feature-title"><span class="lore-sigil">${svgIcon('layers')}</span><div><small>MARCO DE ASCENSÃO</small><h3>RUÍNA LEGADO & FORMAÇÃO DE PARTY</h3></div></div>
-  <p>Após explorar cinco níveis dimensionais, os escaladores podem selecionar uma <strong>Classe</strong> de determinado tipo na primeira <strong>Ruína Legado</strong>. Esse marco representa uma mudança importante na progressão dos personagens: as classes foram concebidas para se complementar, e não para atuar isoladamente.</p>
-  <p>Avançar até o quinto nível sem formar uma <strong>Party</strong> é impossível. Por isso, grupos equilibrados são essenciais: cada integrante deve contribuir com capacidades que cubram as limitações dos demais.</p>
+ <div class="lore-feature legacy-feature" data-lore-record><div class="lore-index">REGISTRO 004 <span>ESTRUTURA DE CLASSE</span></div><div class="lore-feature-title"><span class="lore-sigil lore-sigil--ruin">${svgIcon('ruin')}</span><div><small>MARCO DE ASCENSÃO</small><h3>RUÍNA LEGADO</h3></div></div>
+  <p>Uma Ruína Legado é uma estrutura formada pela própria torre usando um pedaço do reino mental de diversos guerreiros e campeões de outras dimensões, das mais diversas classes. O nível de uma Ruína Legado indica qual é o nível de missão de classe que ela concederá para o escalador. Elas são importantes para o futuro avanço de classe que necessita do item legado concedido ao completar sua respectiva missão. Elas podem aparecer nos diversos níveis de desafio aleatoriamente conforme os escaladores sobem a torre. A única ruína legado encontrada em um nível compartilhado é de 1° grau, movida para a academia onde fica desde então.</p>
+  <div class="system-note legacy-party-note"><span class="note-sigil">${svgIcon('classMark')}</span><p><strong>Progressão e formação de Party</strong><br>Após explorar cinco níveis dimensionais, os escaladores podem selecionar uma <strong>Classe</strong> de determinado tipo na primeira <strong>Ruína Legado</strong>. Esse marco representa uma mudança importante na progressão dos personagens: as classes foram concebidas para se complementar, e não para atuar isoladamente. Avançar até o quinto nível sem formar uma <strong>Party</strong> é impossível. Por isso, grupos equilibrados são essenciais: cada integrante deve contribuir com capacidades que cubram as limitações dos demais.</p></div>
   <div class="party-flow"><span>ESCALADORES</span><b>${svgIcon('arrow')}</b><span>PARTY</span><b>${svgIcon('arrow')}</b><span>RUÍNA LEGADO</span><b>${svgIcon('arrow')}</b><span>CLASSE</span></div>
+ </div>
+ <div class="lore-feature tower-shop-feature" data-lore-record><div class="lore-index">REGISTRO 005 <span>COMÉRCIO E RECURSOS</span></div><div class="lore-feature-title"><span class="lore-sigil lore-sigil--shop">${svgIcon('shop')}</span><div><small>ECONOMIA DOS ANDARES</small><h3>LOJA DA TORRE</h3></div></div>
+  <p>Trata-se de uma loja que aparece junto a um comerciante toda vez que os escaladores completam um andar. Ela pode oferecer aleatoriamente três itens diferentes para compra. Caso os escaladores não possuam dinheiro suficiente, ela fica ativa no andar de desafio enquanto os escaladores não subirem para tentar completar o próximo. Muitos dos mais raros itens leiloados fora da torre em leilões secretos externos são obtidos de lojas da torre e revendidos fora dela.</p>
+  <div class="system-note shop-stock-note"><span class="note-sigil">${svgIcon('database')}</span><p><strong>Oferta de mercadorias</strong><br>Três itens são apresentados aleatoriamente a cada conclusão de andar. A loja permanece disponível no andar de desafio enquanto os escaladores não iniciarem a tentativa de conclusão do próximo.</p></div>
+ </div>
+ <div class="lore-feature rank-archive-feature" data-lore-record><div class="lore-index">REGISTRO 006 <span>ESCALA DE PERICULOSIDADE</span></div><div class="lore-feature-title"><span class="lore-sigil lore-sigil--rank">${svgIcon('rank')}</span><div><small>CLASSIFICAÇÃO DE AMEAÇAS</small><h3>RANK DE MONSTROS</h3></div></div>
+  <p>Os monstros encontrados na Torre são classificados de acordo com o perigo que representam, sua capacidade de combate e a escala de destruição que podem provocar. A classificação orienta os escaladores sobre o nível de ameaça esperado.</p>
+  <div class="rank-grid">
+   <article class="rank-card" style="--rank-color:#8fa5b5"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankInsect')}</span><span class="rank-number">RANK 01</span><h4>Irrisório</h4></div><p>Monstros desta classificação representam um perigo leviano, cuja até uma criança conseguiria lidar. Entram aqui monstros de baixo nível evolutivo do tipo inseto e planta, bem como monstros de natureza pacífica e em casos raros, filhotes de alguns monstros de rank maior também se enquadram nesta classificação.</p></article>
+   <article class="rank-card" style="--rank-color:#d7ae63"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankPetulant')}</span><span class="rank-number">RANK 02</span><h4>Petulante</h4></div><p>Está classificado é aplicada a monstros que não representam perigo real pra um aventureiro bem treinado. Aqui entram monstros minions e de Inundação, como gnomos, esqueletos e comedores de pedra.</p></article>
+   <article class="rank-card" style="--rank-color:#e58b57"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankAlgoz')}</span><span class="rank-number">RANK 03</span><h4>Algoz</h4></div><p>Monstros de mediana inteligente, estes necessitam de um grupo para extermínio, pois além de sua força um pouco acima, também são capazes de formular estratégias e aprender com batalhas passadas. Portanto não se deve deixá-los escapar, quanto mais velhos são, mais difíceis de matar.</p></article>
+   <article class="rank-card" style="--rank-color:#ad91e8"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankCommander')}</span><span class="rank-number">RANK 04</span><h4>Comandante</h4></div><p>Nesta classificação os monstros já possuem alta capacidade inteligível, sendo capazes até mesmo de usar magia complexa. Estes são sempre guardados por pelo menos 5 minions, e são ótimos em batalhas de média escala, deve-se enfrenta-los com ao menos uma vanguarda para garantir chance de vitória.</p></article>
+   <article class="rank-card" style="--rank-color:#ef9b53"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankChampion')}</span><span class="rank-number">RANK 05</span><h4>Campeão</h4></div><p>Nesta classificação o monstro é extremamente forte e pode possuir equipamentos e técnicas refinadas, se você vê-lo sem a capacidade de o enfrentar é melhor rezar, já dizia Estelford Belmond em seu livro <em>Estermínio de Inundações</em>, “Estas coisas tem sentidos bizarros, se você o vê, ele já te viu a muito tempo”.</p></article>
+   <article class="rank-card" style="--rank-color:#e26a78"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankKing')}</span><span class="rank-number">RANK 06</span><h4>Rei</h4></div><p>Monstros dessa classificação são um problema para uma região inteira, eles possuem alta força e inteligência, além de habilidades mágicas superiores, e são capazes de reunir minions de rank algoz aos milhares, alguns até mesmo podem ter campeões os servindo. Tudo isso demanda ao menos um exército de medio porte para combate-los.</p></article>
+   <article class="rank-card" style="--rank-color:#ed6950"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankWorld')}</span><span class="rank-number">RANK 07</span><h4>Mundial</h4></div><p>Nesta classificação o monstro representa um perigo para reinos inteiros, seja por possuir muitos números ao seu favor ou por ter transcendido seu nível e alcançar uma espécie de monstro ainda não conhecida. Estes são monstros que precisam ser mortos a todo custo e geralmente são caçados por uniões de guildas ou grupos governamentais usando elites 3° ou até 4° avanço.</p></article>
+   <article class="rank-card" style="--rank-color:#e84d61"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankExtinction')}</span><span class="rank-number">RANK 08</span><h4>Extinção</h4></div><p>Bestas nesta classificação só foram avistadas três vezes em toda a história da torre e são sempre acompanhadas por fenômenos naturais de grande escala como furacões, tsunamis, nevascas e terremotos. Eram muito específicas e diferentes entre si, sua única semelhança era a densidade do Karma que fazia até mestres espadachins e magos avançados vomitarem pela pressão exercida no ambiente ao redor. Sua eliminação só foi possível quando dragões ou deuses interviram abençoando heróis ou descendo diretamente.</p></article>
+   <article class="rank-card rank-card--apocalypse" style="--rank-color:#d52c58"><div class="rank-card-head"><span class="rank-sigil">${svgIcon('rankApocalypse')}</span><span class="rank-number">RANK 09</span><h4>Apocalipse</h4></div><p>Esta é uma classificação que nunca foi utilizada, trata-se de um conceito estudado pelos primeiros escaladores a partir de ilustrações em templos e cavernas que sobreviveram em níveis de desafio. As pinturas concistiam de monstros das mais variadas formas, engolindo o que parecem ser astros, ou de sombras englobando continentes. Seja o que for, eles atribuem a força e tamanho ao fato de que durante a era mítica nos andares, seres dos vários planos caminhavam livremente na Terra.</p></article>
+  </div>
+ </div>
+ <div class="lore-feature level-design-feature" data-lore-record>
+  <div class="lore-index">REGISTRO 007 <span>ARQUITETURA DOS ANDARES</span></div>
+  <div class="lore-feature-title"><span class="lore-sigil lore-sigil--leveldesign">${svgIcon('levelDesign')}</span><div><small>MAPEAMENTO E PERIODICIDADE</small><h3>LEVEL DESIGN</h3></div></div>
+  <p>O level design da Torre possui periodicidade; por isso, foi possível mapeá-lo em partes. Cada andar é sempre dividido em dois: <strong>Andar de Desafio</strong> e <strong>Andar Compartilhado</strong>. O Andar de Desafio é onde os escaladores passam por sua respectiva provação para ascender a um novo andar. O Andar Compartilhado é onde todos os escaladores que atingiram aquele andar podem se encontrar. Geralmente, possui uma cidade-estado que serve como base comercial e local de descanso.</p>
+  <div class="level-split-flow"><div class="level-split-node"><span class="level-split-icon">${svgIcon('challengeFloor')}</span><span><small>PARTE 01</small><strong>ANDAR DE DESAFIO</strong><em>Provação e ascensão</em></span></div><div class="level-split-divider">${svgIcon('arrow')}</div><div class="level-split-node"><span class="level-split-icon">${svgIcon('sharedFloor')}</span><span><small>PARTE 02</small><strong>ANDAR COMPARTILHADO</strong><em>Convívio e descanso</em></span></div></div>
+ </div>
+ <div class="lore-structure-grid">
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 008 <span>PROGRESSÃO E PROVAÇÃO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--challenge">${svgIcon('challengeFloor')}</span><div><small>CAMADA DIMENSIONAL</small><h3>ANDAR DE DESAFIO</h3></div></div>
+   <p>Também chamado de <em>Level de Desafio</em>, trata-se do andar alcançado ao escalar a Torre e atravessar uma camada dimensional. Quando isso acontece, o Sistema da Torre alerta os escaladores sobre a entrada e lhes concede a opção de escolher a dificuldade do desafio. Quanto maior a dificuldade, maiores são as recompensas, os recursos e os benefícios obtidos no andar. Além disso, certas estruturas só aparecem em dificuldades específicas.</p>
+   <p>As dificuldades são quatro: <strong>Normal, Mediana, Difícil e Infernal</strong>. Todo Andar de Desafio possui uma Zona Neutra, um Boss de Andar, uma missão principal e pelo menos uma estrutura de Dungeon. Sua extensão é limitada, ao contrário da do Andar Compartilhado, geralmente por uma barreira natural ou artificial.</p>
+   <p>Para completar o desafio, os escaladores precisam derrotar o Boss de Andar e resolver a missão principal. Não é possível sair do Andar de Desafio sem completá-lo, mas, assim que isso acontecer, é possível sair e retornar a ele sempre que quiser.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 009 <span>AMEAÇA OPCIONAL</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--miniboss">${svgIcon('miniBoss')}</span><div><small>ENCONTRO EXTRA</small><h3>MINI BOSS</h3></div></div>
+   <p>Possui 40% de chance de aparecer em cada andar. Trata-se de um monstro temático forte, mas com dificuldade inferior à do Boss de Andar. Não é necessário derrotá-lo, mas fazê-lo concede recompensas adicionais.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 010 <span>RECOMPENSA ESPECIAL</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--relic">${svgIcon('reliquary')}</span><div><small>ESTRUTURA DE TESOURO</small><h3>RELICÁRIO</h3></div></div>
+   <p>O Relicário é uma estrutura que só aparece a partir da dificuldade Mediana, com 10% de chance, aumentando em 20% a cada dificuldade superior. Essa estrutura sempre guarda um item ou uma peça de equipamento de grande qualidade. Geralmente, está protegida por um desafio temático variado; concluí-lo libera o item do Relicário.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 011 <span>ÁREA DE PREPARAÇÃO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--safe">${svgIcon('safeZone')}</span><div><small>PROTEÇÃO E DESCANSO</small><h3>ZONA SEGURA</h3></div></div>
+   <p>É uma pequena área dentro do Level de Desafio cuja taxa de surgimento de monstros e a presença deles são bastante limitadas. Os inimigos geralmente a evitam, a menos que sejam atraídos para ela. A Academia recomenda que os escaladores sempre procurem essa área ao entrar em um novo andar, pois é nela que devem montar acampamento para descanso e preparação.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 012 <span>OBJETIVO DE CONCLUSÃO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--floorboss">${svgIcon('floorBoss')}</span><div><small>AMEAÇA PRINCIPAL</small><h3>BOSS DE ANDAR</h3></div></div>
+   <p>Trata-se de um monstro temático extremamente forte, cuja presença é superior à de qualquer outro monstro do andar. A Academia não recomenda enfrentá-lo diretamente, mas de forma estratégica, com emboscadas e armadilhas. É um dos dois requisitos para avançar ao próximo andar.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 013 <span>EXPLORAÇÃO E RECURSOS</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--dungeon">${svgIcon('dungeon')}</span><div><small>COMPLEXO TEMÁTICO</small><h3>ESTRUTURA DE DUNGEON</h3></div></div>
+   <p>É um complexo natural ou artificial, com temática própria, onde os escaladores podem se preparar e se fortalecer para concluir o andar. Dentro dele, encontram-se monstros menores, armadilhas, itens únicos, missões secundárias, salas secretas e recompensas.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 014 <span>REQUISITO DE CONCLUSÃO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--mainquest">${svgIcon('mainQuest')}</span><div><small>PROVAÇÃO DO SISTEMA</small><h3>MISSÃO PRINCIPAL</h3></div></div>
+   <p>É um dos dois requisitos para completar o andar. Trata-se de um desafio temático proposto pela Torre aos escaladores, geralmente na forma de um problema. Pode ser completado utilizando os elementos do próprio andar, mas há várias formas de resolvê-lo: a solução pode ser óbvia ou difícil, mas nunca impossível. A Torre nunca concede desafios impossíveis.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 015 <span>OBJETIVO OPCIONAL</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--sidequest">${svgIcon('sideQuest')}</span><div><small>RECOMPENSA ADICIONAL</small><h3>MISSÃO SECUNDÁRIA</h3></div></div>
+   <p>É uma missão que pode surgir durante a exploração do andar. Não é requisito para nada, mas concede recompensas extras ou especiais quando concluída. Sua dificuldade não costuma ser maior que a da própria missão principal, mas, em casos muito específicos, isso pode ocorrer. A dificuldade está diretamente ligada às recompensas.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 016 <span>CONVÍVIO E ORGANIZAÇÃO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--shared">${svgIcon('sharedFloor')}</span><div><small>DIMENSÃO DE ACESSO COMUM</small><h3>ANDAR COMPARTILHADO</h3></div></div>
+   <p>Trata-se da parte de um andar da Torre que todos os que o completaram podem acessar. Nele são formadas bases próprias para postos comerciais, exploração de recursos, negociação com habitantes da dimensão daquele andar, entre outras formas de organização social fundamentais para a exploração da Torre. Ele não possui limite: é literalmente outra dimensão associada a um conjunto de andares específicos, cujo tema é o da própria dimensão.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 017 <span>EVENTO DE DESTRUIÇÃO EM MASSA</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--apocalypse">${svgIcon('floorApocalypse')}</span><div><small>PROTOCOLO DE EMERGÊNCIA</small><h3>APOCALIPSE DE ANDAR</h3></div></div>
+   <p>É um evento que pode ocorrer tanto nos andares de desafio quanto nos andares compartilhados. Ele pode ser ativado quando certas condições são cumpridas dentro de um andar; por isso, essas condições geralmente são mapeadas e protegidas, para que não possam ser ativadas sem autorização ou por acaso, involuntariamente.</p>
+   <p>Quando um Apocalipse de Andar é ativado, ninguém consegue deixar o andar compartilhado, e um evento de destruição em massa ocorre. Ele pode ser causado por um monstro de classificação Mundial ou superior, por um evento natural devastador ou até pela ativação de meios artificiais capazes de provocar grande destruição. Para impedir isso, é necessário conter a causa e interromper o Apocalipse de Andar. Os responsáveis pela contenção recebem recompensas muito especiais.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 018 <span>SEGREDOS DO ANDAR</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--hidden">${svgIcon('hiddenPiece')}</span><div><small>ÁREA DESBLOQUEÁVEL</small><h3>PEÇA OCULTA</h3></div></div>
+   <p>É uma parte de um andar, seja de desafio, seja compartilhado, que permanece oculta até que certas condições sejam cumpridas. Ela oferece um ambiente totalmente novo para a exploração dos escaladores, além de muitas recompensas únicas e segredos ligados às dimensões e à própria Torre. Existem peças ocultas em qualquer andar compartilhado, mas, nos andares de desafio, elas só aparecem a partir da dificuldade Difícil, com 100% de certeza.</p>
+  </article>
+ </div>
+ <div class="lore-structure-grid lore-society-grid">
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 019 <span>CONDIÇÃO DE ASCENSÃO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--ranker">${svgIcon('ranker')}</span><div><small>RESTRIÇÃO DE PROGRESSÃO</small><h3>RANKER</h3></div></div>
+   <p>Um Ranker é um escalador que, ao subir a Torre, em determinado momento, deixa de poder voltar aos andares anteriores ou sair do andar em que se encontra. Resta-lhe apenas alternar entre seu Andar de Desafio concluído e o Andar Compartilhado, ou continuar subindo.</p>
+   <p>Não se sabe quais são as causas dessa condição nem como removê-la. Alguns a tratam como uma maldição da Torre; outros, como uma afirmação de que possuem potencial para continuar subindo. O fato é que esses escaladores não costumam ter vidas muito longas.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 020 <span>REFERÊNCIA E TREINAMENTO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--master">${svgIcon('floorMaster')}</span><div><small>ESPECIALISTA DE ANDAR</small><h3>MESTRE DE ANDAR</h3></div></div>
+   <p>Quando um Ranker para e desiste de continuar subindo a Torre, permanecendo em seu respectivo Andar de Desafio e no Andar Compartilhado, passa a ser chamado de Mestre de Andar. Esses mestres conhecem tudo sobre o nível em que pararam e geralmente estão à disposição para treinar escaladores ou ensiná-los sobre os desafios mais comuns daquele andar.</p>
+   <p>Existem muitos motivos para que parem, mas os mais óbvios são a dificuldade de continuar subindo sozinho e a falta de escaladores com quem compartilhar as dificuldades nos andares compartilhados mais altos.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 021 <span>ADMINISTRAÇÃO DOS ANDARES</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--manager">${svgIcon('floorManager')}</span><div><small>ADMINISTRADOR DA TORRE</small><h3>GERENTE DE ANDAR</h3></div></div>
+   <p>Trata-se de um ser que administra os andares da Torre, atuando como um mordomo ou organizador de eventos. Geralmente é neutro e só aparece para parabenizar os escaladores quando concluem um andar ou entram em um novo Andar Compartilhado.</p>
+   <p>Ainda assim, pode mediar negociações com divindades e seres demoníacos dos diferentes panteões da Stream Estelar, que utilizam os desafios da Torre como entretenimento. Não é recomendado atacá-los nem suborná-los: são absolutos dentro da Torre, nunca quebram suas regras e buscam sempre manter o equilíbrio.</p>
+   <p>Também permanecem ativos como usuários da Stream Estelar. Portanto, se precisar da ajuda de algum, basta pedir em voz alta. Com bastante sorte e um pouco de boa-fé, talvez você receba apoio.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 022 <span>OBSERVAÇÃO E ENTRETENIMENTO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--stream">${svgIcon('stellarStream')}</span><div><small>SERVIÇO EXTRADIMENSIONAL</small><h3>STREAM ESTELAR</h3></div></div>
+   <p>É um serviço de entretenimento destinado a seres de ordem de vida divina e superior. Funciona em conjunto com a Torre. Desde que ela começou a ser explorada, a própria Torre, em algumas ocasiões, envia mensagens alertando que alguém — geralmente usando um pseudônimo — está de olho em você.</p>
+   <p>Todos os andares da Torre são visíveis de maneira onisciente por esses seres, que conseguem interagir de forma limitada, mediante algum custo, nos andares compartilhados e de desafio. Muitos são malignos e se entretêm com a carnificina de escaladores e atos diabólicos dentro da Torre; outros são benignos e se alegram com a ascensão de novos heróis por meio dela.</p>
+   <p>Não se tem muito conhecimento sobre todos eles. Alguns parecem se conhecer e agir em conjunto, agrupados em um panteão, mas o uso de pseudônimos, que trocam constantemente, dificulta sua catalogação.</p>
+  </article>
+  <article class="lore-panel lore-record-card" data-lore-record>
+   <div class="lore-index">REGISTRO 023 <span>AGRUPAMENTO DE EXISTÊNCIAS</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--pantheon">${svgIcon('pantheons')}</span><div><small>CLASSIFICAÇÃO DE ENTIDADES</small><h3>PANTEÕES</h3></div></div>
+   <p>É uma forma de tentar agrupar os seres conhecidos por meio da Stream Estelar. Essa classificação começou a partir da associação de mensagens enviadas aos escaladores pela Torre, que eram respondidas por mensagens de outros seres, algumas indicando favor, outras revolta.</p>
+   <p>Com isso, foram sendo formuladas teorias sobre agrupamentos e relações entre as existências que assistem aos escaladores subirem à Torre. Seres malignos e teoricamente hostis aos escaladores são categorizados como demônios; seres benignos são categorizados como divindades.</p>
+   <p>Além desses grupos, há seres extremamente neutros, que não interagem nem são mencionados por nenhuma outra existência, o que dificulta sua classificação. São chamados de <strong>Anônimos</strong>. Entre eles, há ainda aqueles que são reconhecidos por outras existências, mas pertencem a panteões tão variados e apresentam interações tão estranhas que não fazem sentido. Esses são chamados de <strong>Divindades Exteriores</strong>.</p>
+  </article>
+  <article class="lore-feature lore-record-card lore-academy-record" data-lore-record>
+   <div class="lore-index">REGISTRO 024 <span>FORMAÇÃO INSTITUCIONAL</span></div>
+   <div class="lore-feature-title"><span class="lore-sigil lore-sigil--academy">${svgIcon('academy')}</span><div><small>PREPARAÇÃO E RECRUTAMENTO</small><h3>ACADEMIA DE ESCALADORES</h3></div></div>
+   <p>Fundada uma década após o surgimento da Torre pelas instituições governamentais de cada região contemplada com uma entrada, a Academia de Escaladores é um núcleo de treinamento prévio, criado com o objetivo de reduzir drasticamente o índice de mortalidade nos andares iniciais da Torre. Existem vários polos, cada um próximo a uma respectiva entrada da Torre, mas apenas uma unidade central.</p>
+   <p>Nessa central, localizada na entrada da <strong>Torre das Rosas</strong>, fica guardada a maior parte dos registros originais do banco de dados dos escaladores, obtidos dentro da Torre, além da primeira Ruína Legado, utilizada para conceder classes de 1º avanço aos recrutas da Academia. Portanto, toda adesão à Academia é realizada na central, pois é lá que os recrutas obtêm sua classe.</p>
+   <p>Para ser recrutado, é preciso ter entre 15 e 16 anos. Como o teste é realizado duas vezes por ano, existem apenas quatro chances de entrar na Academia. As provas incluem um teste geral de QI e provas de rendimento físico, mas os valores de corte são altíssimos. Ao passar e ser chamado, o recruta será designado a um dos polos, geralmente o mais próximo de sua cidade natal, mas isso pode variar.</p>
+   <p>Após isso, o escalador passará dois anos treinando para aperfeiçoar sua respectiva classe com professores que são escaladores aposentados de verdade. Quando completam dois anos na Academia, os recrutas passam por uma colônia de um semestre, treinando em conjunto com recrutas de várias classes distintas. Após esse período, há a cerimônia de agrupamento, e os recrutas montam suas Partys para treinamento em grupo.</p>
+   <p>Nos dois anos e meio seguintes, os recrutas treinam intensamente e, ao se graduarem, recebem permissão para escalar a Torre junto com a Party com a qual se familiarizaram durante o treinamento. Há uma cerimônia nessa graduação, na qual guildas subsidiárias escolhem os melhores e os apoiam. Aqueles que sobram são integrados às forças do governo, que ficam responsáveis por realizar a última cerimônia: levá-los até a Torre mais próxima.</p>
+  </article>
+  <article class="lore-panel lore-record-card lore-guilds-record" data-lore-record>
+   <div class="lore-index">REGISTRO 025 <span>ESTRUTURA DE APOIO</span></div>
+   <div class="lore-panel-head"><span class="lore-sigil lore-sigil--guilds">${svgIcon('guilds')}</span><div><small>INVESTIMENTO E ORGANIZAÇÃO</small><h3>GUILDAS E ORGANIZAÇÕES</h3></div></div>
+   <p>Além do governo, existem organizações subsidiárias a ele, criadas por escaladores independentes, que investem diretamente em escaladores promissores da Academia. Elas possuem certos benefícios relacionados à exploração da Torre e ao acesso a espaços nos andares compartilhados.</p>
+   <p>Existem guildas muito poderosas e uma certa competição por recursos, mas as ordens governamentais procuram mediar conflitos e situações. Ainda assim, dentro da Torre, a influência do governo não é tão grande, e conflitos de pequena escala costumam acontecer.</p>
+  </article>
  </div>
  </section>`,
  mecanicas: () => emptyPage("Mecânicas","SYSTEM MODULE","Regras fundamentais, testes, atributos, combate, progressão e demais sistemas serão adicionados neste módulo.","sliders"),
  classes: () => emptyPage("Classes","CLASS ARCHIVE","Classes, caminhos de especialização, habilidades e progressões estarão disponíveis aqui em futuras atualizações.","classMark"),
  tracos: () => traitPage(),
- bestiario: () => emptyPage("Bestiário","BESTIARY ARCHIVE","Criaturas, monstros, espíritos e entidades encontradas nos andares da Torre serão catalogados aqui.","book"),
+ bestiario: () => bestiaryPage(),
  itens: () => emptyPage("Itens","ITEM ARCHIVE","Equipamentos, armas, consumíveis, artefatos e recursos descobertos na Torre serão catalogados aqui.","database")
 };
 
@@ -870,6 +1246,163 @@ function traitRaritySvg(rarity,small=false){
  if(small&&meta.slug==='unico')content=content.replace(/<circle class=\"trait-electron[^>]*>[\s\S]*?<\/circle>/g,'');
  return `<svg class="trait-rarity-symbol${small?' trait-rarity-symbol--small':''}" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${content}</svg>`;
 }
+const BESTIARY_ORIGINS=['Natural','Sobrenatural','Artificial','Exterior','Anômalo','Humanoide'];
+const BESTIARY_CATEGORIES=['Fera','Dracônico','Demoníaco','Vegetal','Elemental','Artificial','Morto-vivo','Humanóide','Aberração'];
+const BESTIARY_THREATS=['Irrisório','Petulante','Algoz','Comandante','Campeão','Rei','Mundial','Extinção','Apocalipse'];
+const BESTIARY_THREAT_COLORS={Irrisório:'#8298a9',Petulante:'#d7ae63',Algoz:'#e58b57',Comandante:'#ad91e8',Campeão:'#ef9b53',Rei:'#e26a78',Mundial:'#ed6950',Extinção:'#e84d61',Apocalipse:'#d52c58'};
+const BESTIARY_ORIGIN_ICONS={Natural:'nature',Sobrenatural:'demon',Artificial:'items',Exterior:'spark',Anômalo:'glow',Humanoide:'presence'};
+const BESTIARY_CATEGORY_ICONS={Fera:'goblin',Dracônico:'dragon',Demoníaco:'demon',Vegetal:'nature',Elemental:'magic',Artificial:'items','Morto-vivo':'skull','Humanóide':'presence',Aberração:'glow'};
+const bestiaryRecords=[{
+ id:'goblins',name:'Goblins',origin:'Natural',category:'Demoníaco',threat:'Petulante',
+ description:'Criaturas pequenas e verdes que geralmente se localizam nos andares iniciais em áreas de floresta, cavernas, montanhas e vales. Estes seres são fracos e geralmente não ofereceriam muita dificuldade, isto se não andassem sempre em bando. Seu estilo de combate é bastante sorrateiro e se combinam bem quando em conjunto. São predominantemente hostis e sempre atacam primeiro. São mestres em armadilhas e emboscadas, em um andar com goblins, todo passo é estreito. Suas variações são bastante relativas, goblins de floresta são os mais comuns, mas existem também goblin xamãs, campeões, além das formas evolutivas: Rei goblin e Hobgoblin, consideradas extremamente perigosas. Apesar de parecerem humanóides, é preciso se atentar aos detalhes, pois sua verdadeira natureza é demoníaca.',
+ attributes:[['knowledge','Conhecimento','Var'],['constitution','Constituição','3d6'],['agility','Agilidade','8'],['presence','Presença','10'],['intuition','Intuição','7'],['yearning','Anseio','12'],['strength','Força','Var'],['luck','Sorte','8']],
+ body:[['head','Cabeça','10 + Constituição'],['torso','Tronco','12 + Constituição'],['arm','Braço-Esq','6 + Constituição'],['arm','Braço-Dir','6 + Constituição'],['leg','Perna-Esq','8 + Constituição'],['leg','Perna-Dir','8 + Constituição']],
+ defense:[['head','Cabeça','0','7'],['torso','Tronco','0','8'],['arm','Braços','0','4'],['leg','Pernas','0','4']],resistances:'Nenhuma',weaknesses:'Nenhuma',
+ abilities:[
+  ['Comportamento de Ninhada','Passiva','Sempre que um goblin entra em combate, ainda que sozinho, após dois turnos, 1d2+1 goblins entram também.'],
+  ['Estilo de Combate Goblin','Passiva','Goblins desenvolveram um estilo de combate próprio baseado na própria anatomia e estatura. Ao usar armas corpo a corpo, os únicos locais acertados são o tronco e as pernas.'],
+  ['Sangue Diabólico','Passiva','Os goblins possuem uma origem desconhecida, marcada por demônios. Toda vez que recebe dano, possui 10% de chance de se transformar em um diabrete.']
+ ]
+},
+{
+ id:'diabrete',name:'Diabrete',emblem:'imp',origin:'Natural',category:'Demoníaco',threat:'Petulante',
+ description:'Diabretes são criaturas pequenas de natureza demoníaca, geralmente originadas da transformação de goblins cujo Sangue Diabólico despertou após sofrerem ferimentos. Diferentemente dos goblins comuns, possuem uma aparência mais próxima à de pequenos demônios, com chifres, garras alongadas e caudas. Sua inteligência também é mais desenvolvida, permitindo que compreendam situações complexas. Diabretes são criaturas extremamente ardilosas e cruéis, preferindo atacar adversários desprevenidos, explorar suas fraquezas e utilizar o ambiente a seu favor. Suas manifestações demoníacas permitem que produzam pequenas chamas infernais, geralmente utilizadas para atacar à distância ou provocar distrações. Embora sejam capazes de lutar individualmente, costumam permanecer próximos de ninhadas de goblins, assumindo posições de liderança ou utilizando-os como suporte durante confrontos. Sua transformação não representa necessariamente uma evolução definitiva, pois diabretes que sobrevivem por muito tempo podem desenvolver características adicionais, tornando-se variantes mais perigosas ou evoluindo para espécies demoníacas superiores.',
+ attributes:[['knowledge','Conhecimento','8'],['constitution','Constituição','2d6+2'],['agility','Agilidade','11'],['presence','Presença','11'],['intuition','Intuição','9'],['yearning','Anseio','13'],['strength','Força','6'],['luck','Sorte','9']],
+ body:[['head','Cabeça','9 + Constituição'],['torso','Tronco','11 + Constituição'],['arm','Braço-Esq','6 + Constituição'],['arm','Braço-Dir','6 + Constituição'],['leg','Perna-Esq','8 + Constituição'],['leg','Perna-Dir','8 + Constituição']],
+ defense:[['head','Cabeça','2','6'],['torso','Tronco','3','7'],['arm','Braços','1','4'],['leg','Pernas','1','5']],
+ resistances:'Fogo/Chama leve (metade do dano se alinhado ao elemento)',weaknesses:'Nenhuma definida',
+ abilities:[
+  ['Salto Escorregadio','Passiva','Graças à agilidade e ao porte reduzido, o diabrete ganha +2 em testes para esquivar e pode se mover até 2 m extras sem gastar estamina ao recuar após uma ação de ataque.'],
+  ['Fagulha Traiçoeira','Ativa','Em uma ação de ataque, dispara uma pequena centelha infernal ou golpeia com garras aquecidas (Garras 2d4 ou efeito mágico leve de 1d6 de dano). Se o alvo falhar em esquivar, sofre 1,5x o dano e fica com a atenção desviada para o diabrete até o próximo turno.'],
+  ['Zombaria Perversa','Suporte','Em uma ação de suporte, o diabrete provoca ou zomba de um alvo próximo usando Presença. Se o alvo ceder à provocação, recebe -2 em testes que exijam calma ou concentração até o fim da rodada e pode ser induzido a mirar uma parte específica, abrindo brecha para contra-ataques ou esquivas.']
+ ]
+
+},
+{
+ id:'hobgoblin',name:'Hobgoblin',emblem:'hobgoblin',origin:'Natural',category:'Demoníaco',threat:'Algoz',
+ description:'Evolução corpulenta e brutal de um goblin, com musculatura densa, pele acinzentada ou vermelho-escura, chifres espessos e traços demoníacos mais evidentes. Abandona a covardia instintiva dos goblins comuns para assumir o papel de capataz, sargento ou líder de matilha/bando; não costuma formar grandes reinos sozinho, mas mantém grupos sob rédea curta usando medo, castigos físicos e recompensas brutais. Aparece em cavernas profundas, túneis rochosos, matas fechadas de andares iniciais/intermediários e ruínas ou gargalos onde possa controlar passagens. Empurra goblins menores para a linha de frente ou para disparar armadilhas e prender alvos, enquanto aguarda na sombra ou atrás de uma cobertura para golpear alvos já feridos, desequilibrados ou sem mobilidade. Combina força física alta com instinto de caçador e aprendizado — se escapar de um confronto, adapta suas rotas, armadilhas e alvos nas cenas seguintes, além de punir severamente quem erra contra-ataques ou subestima seu alcance.',
+ attributes:[['knowledge','Conhecimento','11'],['constitution','Constituição','4d6+4'],['agility','Agilidade','13'],['presence','Presença','14'],['intuition','Intuição','12'],['yearning','Anseio','15'],['strength','Força','16'],['luck','Sorte','10']],
+ body:[['head','Cabeça','13 + Constituição'],['torso','Tronco','16 + Constituição'],['arm','Braço-Esq','10 + Constituição'],['arm','Braço-Dir','10 + Constituição'],['leg','Perna-Esq','11 + Constituição'],['leg','Perna-Dir','11 + Constituição']],
+ defense:[['head','Cabeça','3','10'],['torso','Tronco','4','12'],['arm','Braços','2','8'],['leg','Pernas','2','8']],
+ resistances:'Fogo/Chama leve (metade do dano se alinhado ao elemento); -2 de redução em dano físico não crítico no tronco',weaknesses:'Nenhuma definida',
+ abilities:[
+  ['Brutalidade de Emboscada','Passiva','Quando ataca um alvo que ainda não agiu na rodada ou que sofreu penalidade por armadilha/furtividade na mesma cena, o hobgoblin soma +3 no dado de ataque com armas físicas ou de haste/longa e causa +1d6 de dano extra.'],
+  ['Disciplina pelo Chicote e Sangue','Ativa','Em uma ação de suporte, o hobgoblin impõe um comando cruel a goblins ou criaturas subordinadas próximas na mesma cena: aliados afetados ganham +2 em testes de ataque ou movimentação até o fim da próxima rodada, mas recebem 1d4 de dano de estresse/sangramento caso falhem em uma ação.'],
+  ['Golpe Esmagador de Vanguarda','Ativa','Em uma ação de ataque, realiza um golpe pesado (arma Longa 1d20 ou Haste 1d12 + modificador de Força). Se o ataque não for esquivado e superar a defesa física do local atingido, o alvo sofre +2 no teste para evitar a inutilização do membro (se for braço ou perna) ou deve fazer um teste de Constituição para não perder o equilíbrio/recuar 2 m.'],
+  ['Adaptação de Caçador','Passiva','Se o hobgoblin sobreviver a um combate contra o mesmo grupo ou enfrentar o mesmo estilo tático em uma cena posterior, recebe +2 em Intuição e +2 em testes contra táticas já vistas contra ele anteriormente.']
+ ]
+},
+
+{
+ id:'rei-goblin',name:'Rei Goblin',emblem:'goblinKing',origin:'Natural',category:'Demoníaco',threat:'Rei',
+ description:'Gigantesco, coroado por chifres retorcidos e restos de ferro ou ossos forjados como insígnia, o Rei Goblin concentra a linhagem demoníaca de sua espécie em um corpo massivo e cruel. Costuma erguer fortalezas subterrâneas, salões em ruínas antigas, vales fortificados ou redes de cavernas interligadas, onde organiza uma hierarquia rígida de goblins comuns, diabretes, xamãs e hobgoblins sob seu domínio absoluto. Em vez de lutar sozinho no escuro, usa a massa de subordinados para saturar rotas, acionar armadilhas em cadeia e cercar alvos, enquanto observa o campo de batalha para desferir golpes decisivos ou ordenar manobras coordenadas. Seu maior perigo reside na combinação de comando tirânico, capacidade de transformar uma inundação de criaturas fracas em um cerco mortal e resistência brutal, que pune quem tenta derrubá-lo rapidamente sem antes quebrar suas linhas de apoio.',
+ attributes:[['knowledge','Conhecimento','16'],['constitution','Constituição','6d6+10'],['agility','Agilidade','15'],['presence','Presença','19'],['intuition','Intuição','15'],['yearning','Anseio','18'],['strength','Força','21'],['luck','Sorte','13']],
+ body:[['head','Cabeça','18 + Constituição'],['torso','Tronco','24 + Constituição'],['arm','Braço-Esq','14 + Constituição'],['arm','Braço-Dir','14 + Constituição'],['leg','Perna-Esq','15 + Constituição'],['leg','Perna-Dir','15 + Constituição']],
+ defense:[['head','Cabeça','6','14'],['torso','Tronco','8','17'],['arm','Braços','4','11'],['leg','Pernas','5','12']],
+ resistances:'Fogo/Chama (metade do dano se alinhado ao elemento); -3 de redução em dano físico não crítico no tronco e na cabeça',weaknesses:'Nenhuma definida',
+ abilities:[
+  ['Maré Real de Sangue','Passiva','Enquanto o Rei Goblin estiver ativo na cena, subordinados demoníacos ou de linhagem goblin (como goblins comuns, diabretes ou hobgoblins) que entrem em combate ganham +2 em testes de iniciativa ou movimentação na primeira rodada e não sofrem penalidade inicial de hesitação por controle de área ao avançar sobre alvos já engajados.'],
+  ['Ordem de Cerco e Armadilha','Ativa','Em uma ação de suporte, o Rei Goblin coordena até 3 subordinados próximos ou ativa um gatilho de terreno preparado na cena: aliados designados podem executar uma movimentação de até 4 m ou disparar uma armadilha/ataque simples coordenado ainda neste turno, e o próximo ataque do Rei Goblin contra um alvo que sofreu dano de um subordinado ou armadilha nesta rodada ganha +3 no dado de ataque.'],
+  ['Cetro e Clava do Soberano','Ativa','Em uma ação de ataque, desfere um impacto pesado com arma Longa (1d20) ou Haste (1d12) + modificador de Força. Se acertar uma parte do corpo e o dano ultrapassar a defesa física do local, o alvo deve fazer um teste de Constituição ou perder o equilíbrio (ficando em desvantagem em testes de esquiva até o próximo turno); se o alvo tentar contra-atacar e falhar, o Rei Goblin pode empurrá-lo 3 m e forçar o golpe a atingir o tronco ou as pernas do próprio alvo.'],
+  ['Vingança do Trono','Passiva','Sempre que uma parte vital do Rei Goblin (Cabeça ou Tronco) tiver seu HP reduzido pela metade pela primeira vez na cena, ele libera uma onda de pressão demoníaca e fúria: todos os subordinados de rank Petulante ou Algoz na cena ganham +4 em dano físico até o fim da rodada, e o próprio Rei recupera 10 de HP em partes do corpo não vitais.'],
+  ['Presença Tirânica de Soberano','Passiva','Alvos que iniciarem seu turno dentro de 10 m do Rei Goblin e possuírem Anseio ou Presença inferiores aos dele sofrem -2 em testes que exijam sangue-frio ou concentração naquela rodada e perdem o bônus de surpresa ou vantagem furtiva contra o Rei.']
+ ]
+
+},
+{
+ id:'goblin-xama',name:'Goblin Xamã',emblem:'goblinShaman',origin:'Natural',category:'Demoníaco',threat:'Algoz',
+ description:'Menor e mais curvo que um hobgoblin, mas coberto por pinturas rituais feitas com seiva, cinza ou sangue, colares de ossos, chocalhos e cajados retorcidos amarrados com tendões e raízes, o Goblin Xamã é o canal místico da linhagem demoníaca entre os bandos da Torre. Costuma habitar clareiras profundas, câmaras fúngicas ou úmidas, fendas de cavernas e ruínas onde rituais e fumaças possam se acumular, vivendo à sombra de chefes ou liderando grupos coesos por meio de temores supersticiosos e promessas de poder. Em combate, recua para a retaguarda atrás de goblins comuns ou armadilhas, lança hexes e vapores que atrapalham a mira e a calma dos escaladores, e fortalece aliados para que avancem sem hesitar enquanto ele prepara efeitos mais pesados. Seu perigo real está em transformar uma emboscada comum em um atoleiro tático, punindo grupos que ignoram quem está na retaguarda ou avançam sem cautela por áreas tomadas por seus encantamentos.',
+ attributes:[['knowledge','Conhecimento','15'],['constitution','Constituição','3d6+1'],['agility','Agilidade','11'],['presence','Presença','13'],['intuition','Intuição','13'],['yearning','Anseio','16'],['strength','Força','7'],['luck','Sorte','10']],
+ body:[['head','Cabeça','10 + Constituição'],['torso','Tronco','12 + Constituição'],['arm','Braço-Esq','6 + Constituição'],['arm','Braço-Dir','6 + Constituição'],['leg','Perna-Esq','7 + Constituição'],['leg','Perna-Dir','7 + Constituição']],
+ defense:[['head','Cabeça','6','5'],['torso','Tronco','7','6'],['arm','Braços','4','3'],['leg','Pernas','4','4']],
+ resistances:'Fogo/Chama leve (metade do dano se alinhado ao elemento); -2 de redução em dano mágico não crítico',weaknesses:'Corpo físico frágil e baixa redução física em áreas expostas',
+ abilities:[
+  ['Canto de Fúria Sangrenta','Ativa','Em uma ação de suporte, o Goblin Xamã entoa um cântico gutural direcionado a subordinados da mesma linhagem ou bando na cena: até 3 aliados ganham +4 em testes de ataque ou dano físico até o fim da próxima rodada, mas perdem um uso de habilidade no fim de seus turnos pelo esforço frenético.'],
+  ['Névoa de Cinza e Esporos','Ativa','Em uma ação de ataque ou suporte, libera uma nuvem densa de fumaça e esporos amargos em uma área de até 6 m ao redor de um ponto escolhido (duração até o fim da próxima rodada). Alvos dentro da área sofrem -2 em testes de precisão/mira e testes de Intuição relacionados à percepção visual, além de terem sua furtividade ou linha de visão perturbada.'],
+  ['Maldição do Olho Torto','Ativa','Em uma ação de ataque, canaliza um pulso místico pelo cajado ou talismã (Armas Mágicas 4d4 ou efeito mágico de 1d8+3 com base em Conhecimento). Se o ataque não for esquivado e superar a defesa mágica do local atingido, o alvo deve fazer um teste de Anseio; se falhar, sofre -2 em testes de perícias ou esquiva até o fim da próxima rodada devido a espasmos e visão turva.'],
+  ['Instinto de Sobrevivência Covarde','Passiva','Quando um oponente se aproxima a menos de 3 m do Goblin Xamã ou quando ele sofre dano direto em uma parte vital, ele pode gastar o uso desta habilidade para recuar até 3 m sem provocar ataque de oportunidade de alvos não alertas e ganha +2 no próximo teste de esquiva contra o ataque seguinte.']
+ ]
+}
+,
+{
+ id:'mimico',name:'Mímico',emblem:'mimic',origin:'Anômalo',category:'Aberração',threat:'Algoz',
+ description:'Disfarçado com naturalidade assustadora geralmente como baús reforçados, caixas de suprimentos, estátuas de oferta, portas ou mobiliário comum de andares antigos que possuam tamanho semelhante ao seu, o mímico esconde fileiras de dentes irregulares, saliva adesiva e uma língua musculosa sob uma carapaça de aparência inerte. Costuma habitar câmaras de recompensa, salas de tesouro, ruínas abandonadas e rotas de passagem estreitas onde escaladores cansados ou gananciosos baixam a guarda e se aproximam sozinhos, raramente formando bandos extensos — quando há mais de um, agem em silêncio como iscas coordenadas em pontos de decisão. Em combate, espera até o alvo encostar ou abrir a fenda para morder e prender, usando o próprio corpo como cobertura ou bloqueio de passagem enquanto desgasta quem tenta puxar o membro ou forçar a abertura. Seu maior perigo está na surpresa absoluta e na punição a quem age por impulso ou ignora o risco de agarrão e perda de mobilidade em espaços fechados. Até hoje, nunca fora encontrado um mímico com tamanho superior ao de uma parede grande, mas também não se tem conhecimento sobre um limite de crescimento. Algumas variantes como o mímico dourado possuem itens mágicos especiais em seu interior.',
+ attributes:[['knowledge','Conhecimento','12'],['constitution','Constituição','3d6+Var'],['agility','Agilidade','10'],['presence','Presença','12'],['intuition','Intuição','15'],['yearning','Anseio','14'],['strength','Força','16'],['luck','Sorte','12']],
+ body:[['head','Cabeça','10 + Constituição'],['torso','Tronco','18 + Constituição'],['arm','Braço-Esq','11 + Constituição'],['arm','Braço-Dir','11 + Constituição'],['leg','Perna-Esq','9 + Constituição'],['leg','Perna-Dir','9 + Constituição']],
+ defense:[['head','Cabeça','4','11'],['torso','Tronco','6','14'],['arm','Braços','3','9'],['leg','Pernas','2','7']],
+ resistances:'Imunidade a detecção que dependa apenas de reconhecimento visual inicial enquanto imóvel',weaknesses:'Alta vulnerabilidade a fogo intenso na abertura da mandíbula/fenda',
+ abilities:[
+  ['Camuflagem de Isca','Passiva','Enquanto permanece imóvel e sem atacar, o mímico assume a aparência de um objeto inerte. Escaladores que se aproximarem em até 2 m ou interagirem com o objeto sem antes fazer um teste de Intuição ou Percepção contra a furtividade/dissimulação do mímico sofrem -5 em esquiva contra o primeiro ataque dele e perdem o bônus de iniciativa na surpresa inicial.'],
+  ['Mandíbula e Língua Adesiva','Ativa','Em uma ação de ataque, desfere mordida com presas (2d6 + modificador de Força) ou estende a língua para agarrar. Se acertar um braço ou mão sem que o alvo esquive, o membro fica preso pela secreção adesiva: o alvo tem desvantagem em ações que exijam esse braço e deve passar em um teste de Força ou Constituição no início do seu turno para soltá-lo ou gastar uma ação de suporte para forçar a abertura.'],
+  ['Pressão da Carapaça','Passiva','Enquanto um alvo estiver preso ou em contato direto com a boca/corpo do mímico no mesmo espaço, o mímico ganha +2 na defesa física da parte envolvida e pode gastar uma ação ao final do turno para espremer o alvo, causando 1d6 de dano de impacto/esmagamento adicional caso o alvo não tenha se libertado.'],
+  ['Resfriamento Predatório','Passiva','Se o mímico não for eliminado no encontro e recuar ou se esconder novamente na mesma cena ou em outra próxima, passa a exigir um teste de Intuição com +5 de dificuldade para ser reconhecido como disfarce em objetos semelhantes naquela região.']
+ ]
+}
+
+
+];
+const bestiarySearchIndex=new Map(bestiaryRecords.map(record=>[record.id,[record.name,record.origin,record.category,record.threat,record.description,record.resistances,record.weaknesses,...record.attributes.flat(),...record.body.flat(),...record.defense.flat(),...record.abilities.flat()].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()]));
+function bestiaryPage(){
+ const optionList=(items,first)=>`<option value="">${first}</option>`+items.map(item=>`<option value="${escapeTraitHtml(item)}">${escapeTraitHtml(item)}</option>`).join('');
+ return `<section class="section bestiary-section">
+  <div class="section-head"><div><div class="section-kicker">TOWER DATABASE // CREATURE & THREAT ARCHIVE</div><h2>Bestiário</h2><div class="sub">Criaturas, monstros e inimigos catalogados nos andares da Grande Torre.</div></div><div class="count" id="bestiaryCount" role="status" aria-live="polite">${bestiaryRecords.length} REGISTROS</div></div>
+  <div class="bestiary-toolbar"><div class="search"><span class="search-icon">${svgIcon('search')}</span><input id="bestiarySearch" type="search" placeholder="Buscar criatura, atributo, habilidade ou descrição..." aria-label="Buscar no bestiário"></div>
+   <select id="bestiaryOriginFilter" aria-label="Filtrar por origem">${optionList(BESTIARY_ORIGINS,'Todas as origens')}</select>
+   <select id="bestiaryCategoryFilter" aria-label="Filtrar por categoria">${optionList(BESTIARY_CATEGORIES,'Todas as categorias')}</select>
+   <select id="bestiaryThreatFilter" aria-label="Filtrar por ameaça">${optionList(BESTIARY_THREATS,'Todas as ameaças')}</select>
+   <button class="tool-btn" id="bestiaryToggleAll" type="button">${svgIcon('plus')} Expandir todos</button><button class="tool-btn" id="bestiaryResetBtn" type="button">Limpar filtros</button>
+  </div>
+  <div class="bestiary-meta"><span>REGISTROS DE ENCONTRO // DOSSIÊS DE CRIATURAS</span><strong id="bestiaryMetaCount">${bestiaryRecords.length} ARQUIVOS INDEXADOS</strong></div>
+  <div class="bestiary-grid" id="bestiaryGrid"></div>
+ </section>`;
+}
+function bestiaryCard(record,index){
+ const threatColor=BESTIARY_THREAT_COLORS[record.threat]||'#63c5f2';
+ const stats=record.attributes.map(([icon,label,value])=>`<div class="bestiary-stat"><span class="bestiary-stat-icon">${svgIcon(icon)}</span><span class="bestiary-stat-copy"><small>${label}</small><strong>${value}</strong></span></div>`).join('');
+ const bodyRows=record.body.map(([icon,label,value])=>`<div class="bestiary-value-row">${svgIcon(icon)}<span>${label}</span><strong>${value}</strong></div>`).join('');
+ const defenseRows=record.defense.map(([icon,label,magic,physical])=>`<div class="bestiary-defense-row"><span>${svgIcon(icon)} ${label}</span><strong><em>Mágica</em> ${magic}</strong><strong><em>Física</em> ${physical}</strong></div>`).join('');
+ const abilities=record.abilities.map(([name,type,description])=>`<article class="bestiary-ability"><h5>${name}</h5><p>${description}</p><span class="bestiary-ability-type">${svgIcon(type==='Passiva'?'shield':'spark')} ${type}</span></article>`).join('');
+ return `<details class="bestiary-card" data-bestiary-id="${record.id}" style="--threat-color:${threatColor}">
+  <summary class="bestiary-top"><span class="bestiary-index">${String(index+1).padStart(3,'0')}</span><span class="bestiary-emblem" aria-hidden="true">${svgIcon(record.emblem||'goblin')}</span><span class="bestiary-heading"><span class="bestiary-kicker">BESTIARY FILE // ${record.origin.toUpperCase()} ORIGIN</span><h3>${record.name}</h3><span class="bestiary-origin-short">${svgIcon(BESTIARY_ORIGIN_ICONS[record.origin]||'nature')} Origem ${record.origin}</span></span><span class="bestiary-tags"><span class="bestiary-tag threat">${svgIcon('threatPetulant')} ${record.threat}</span><span class="bestiary-tag">${svgIcon(BESTIARY_CATEGORY_ICONS[record.category]||'demon')} ${record.category}</span></span><span class="bestiary-card-controls"><button class="card-expand" type="button" data-toggle-card aria-label="Expandir informações de ${record.name}" aria-expanded="false" title="Expandir informações"><span class="expand-mark" aria-hidden="true"></span></button></span></summary>
+  <div class="bestiary-body"><div class="bestiary-body-head"><span>DOSSIÊ DE CRIATURA // ${record.name.toUpperCase()}</span><span>REGISTRO ${String(index+1).padStart(3,'0')}</span></div>
+   <section class="bestiary-description"><h4 class="bestiary-panel-title">${svgIcon('book')} Descrição</h4><p>${record.description}</p></section>
+   <section class="bestiary-panel"><h4 class="bestiary-panel-title">${svgIcon('target')} Atributos</h4><div class="bestiary-stat-grid">${stats}</div></section>
+   <div class="bestiary-detail-grid"><section class="bestiary-panel"><h4 class="bestiary-panel-title">${svgIcon('body')} Corpo</h4><div class="bestiary-value-list">${bodyRows}</div></section>
+    <section class="bestiary-panel"><h4 class="bestiary-panel-title">${svgIcon('shield')} Defesa</h4><div class="bestiary-value-list">${defenseRows}</div><div class="bestiary-resistance-list"><div class="bestiary-resistance"><strong>${svgIcon('resistance')} Resistências</strong>${record.resistances}</div><div class="bestiary-resistance weakness"><strong>${svgIcon('weakness')} Fraquezas</strong>${record.weaknesses}</div></div></section></div>
+   <section class="bestiary-panel" style="margin-top:12px"><h4 class="bestiary-panel-title">${svgIcon('spark')} Habilidades // ${record.abilities.length} registros</h4><div class="bestiary-abilities">${abilities}</div></section>
+  </div>
+ </details>`;
+}
+function renderBestiary(){
+ const grid=document.getElementById('bestiaryGrid');if(!grid)return;
+ clearDynamicMotion(grid);
+ const normalize=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+ const query=normalize(document.getElementById('bestiarySearch')?.value);
+ const origin=document.getElementById('bestiaryOriginFilter')?.value||'';
+ const category=document.getElementById('bestiaryCategoryFilter')?.value||'';
+ const threat=document.getElementById('bestiaryThreatFilter')?.value||'';
+ const list=bestiaryRecords.filter(record=>(!origin||record.origin===origin)&&(!category||record.category===category)&&(!threat||record.threat===threat)&&(!query||bestiarySearchIndex.get(record.id).includes(query)));
+ const count=document.getElementById('bestiaryCount');if(count)count.textContent=`${list.length} / ${bestiaryRecords.length} REGISTROS`;
+ const meta=document.getElementById('bestiaryMetaCount');if(meta)meta.textContent=`${list.length} ARQUIVOS VISÍVEIS`;
+ grid.innerHTML=list.length?list.map(bestiaryCard).join(''):`<div class="empty bestiary-empty"><span class="symbol">${svgIcon('search','ui-icon xl')}</span><h3>NENHUMA CRIATURA ENCONTRADA</h3><p>Altere os termos da busca ou os filtros de origem, categoria e ameaça.</p></div>`;
+ grid.querySelectorAll('.bestiary-card').forEach(card=>{card.addEventListener('toggle',()=>{syncBestiaryToggle(card);if(card.open)replayExpandableMotion(card);syncBestiaryToggleAllButton()});syncBestiaryToggle(card)});
+ syncBestiaryToggleAllButton();
+ initDynamicMotion(grid);
+}
+function syncBestiaryToggle(card){
+ const button=card.querySelector('[data-toggle-card]');if(!button)return;
+ const action=card.open?'Recolher':'Expandir';
+ button.setAttribute('aria-expanded',String(card.open));
+ button.setAttribute('aria-label',`${action} informações de ${card.querySelector('.bestiary-heading h3')?.textContent||'criatura'}`);
+ button.title=`${action} informações`;
+}
+function syncBestiaryToggleAllButton(){
+ const button=document.getElementById('bestiaryToggleAll');if(!button)return;
+ const cards=[...document.querySelectorAll('.bestiary-card')];
+ const allOpen=cards.length>0&&cards.every(card=>card.open&&card.dataset.motionClosing!=='1');
+ button.innerHTML=`${svgIcon(allOpen?'layers':'plus')} ${allOpen?'Recolher todos':'Expandir todos'}`;
+}
+
 function escapeTraitHtml(value){return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
 function traitPage(){
  const rarityFilters=TRAIT_RARITY_META.map(meta=>`<label class="trait-filter-chip trait-theme-${meta.slug}"><input type="checkbox" data-trait-rarity value="${meta.name}" checked><span class="trait-filter-symbol">${traitRaritySvg(meta.name,true)}</span><span>${meta.name}</span><small>${meta.count}</small></label>`).join('');
@@ -987,7 +1520,7 @@ function renderPhysicals(){
 function syncCardToggle(card){const button=card.querySelector('[data-toggle-card]');if(button){button.setAttribute('aria-expanded',String(card.open));const action=card.open?'Recolher':'Expandir';button.setAttribute('aria-label',`${action} informações de ${card.querySelector('.card-title span:last-child')?.textContent||'físico'}`);button.title=`${action} informações`;}}
 
 /* Observadores compartilhados: entrada real na tela e rearme somente após afastamento. */
-const DYNAMIC_TARGET_SELECTOR='.hero,.section-head,.dashboard-top > *, .module-grid > *, .info-panel,.lore-panel,.lore-feature,.system-record,.physical-card,.race-card,.trait-card,.race-toolbar,.race-meta,.trait-toolbar,.trait-rarity-panel,.trait-meta,.empty,.tool-panel,.stat-panel';
+const DYNAMIC_TARGET_SELECTOR='.hero,.section-head,.dashboard-top > *, .module-grid > *, .info-panel,.lore-panel,.lore-feature,.system-record,.physical-card,.race-card,.trait-card,.bestiary-card,.race-toolbar,.race-meta,.trait-toolbar,.trait-rarity-panel,.trait-meta,.bestiary-toolbar,.bestiary-meta,.empty,.tool-panel,.stat-panel';
 const DYNAMIC_REARM_MARGIN='140px 0px 140px 0px';
 let towerRevealObserver=null;
 let towerRearmObserver=null;
@@ -1073,7 +1606,7 @@ function initDynamicMotion(root=document.getElementById('pageContent')){
 /* Anima o conteúdo já aberto sem alternar opacity para zero nem forçar reflow.
    A mesma rotina também permite recolher o painel antes de fechar o <details>. */
 function animateExpandableContent(card,opening){
- const body=card?.querySelector(':scope > .card-body, :scope > .race-body, :scope > .trait-body');
+ const body=card?.querySelector(':scope > .card-body, :scope > .race-body, :scope > .trait-body, :scope > .bestiary-body');
  if(!body||reduceExpandableMotion()||typeof body.animate!=='function')return null;
  const previous=expandableAnimations.get(card);
  if(previous){previous.cancel();expandableAnimations.delete(card);}
@@ -1140,7 +1673,7 @@ function navigate(page){
  pageContent.innerHTML=pages[page]();
  if(page==='introducao'){
   const input=document.getElementById('loreSearchInput');
-  input?.addEventListener('input',()=>{const q=input.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();let shown=0;document.querySelectorAll('[data-lore-record]').forEach(record=>{const text=record.textContent.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const match=!q||text.includes(q);record.hidden=!match;if(match)shown++});const count=document.getElementById('loreSearchCount');if(count)count.textContent=`${shown} / 04 REGISTROS`});
+  input?.addEventListener('input',()=>{const q=input.value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();let shown=0;document.querySelectorAll('[data-lore-record]').forEach(record=>{const text=record.textContent.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const match=!q||text.includes(q);record.hidden=!match;if(match)shown++});const count=document.getElementById('loreSearchCount');if(count)count.textContent=`${String(shown).padStart(2,'0')} / ${String(document.querySelectorAll('[data-lore-record]').length).padStart(2,'0')} REGISTROS`});
  }
  if(page==='fisicos'){
   const sel=document.getElementById('categoryFilter');
@@ -1176,6 +1709,26 @@ function navigate(page){
   });
   renderTraits();
  }
+ if(page==='bestiario'){
+  let searchDebounce=0;
+  const search=document.getElementById('bestiarySearch');
+  search.addEventListener('input',()=>{clearTimeout(searchDebounce);searchDebounce=setTimeout(renderBestiary,100)});
+  ['bestiaryOriginFilter','bestiaryCategoryFilter','bestiaryThreatFilter'].forEach(id=>document.getElementById(id).addEventListener('change',renderBestiary));
+  document.getElementById('bestiaryToggleAll').addEventListener('click',()=>{
+   const cards=[...document.querySelectorAll('.bestiary-card')];
+   const shouldOpen=cards.some(card=>!card.open);
+   cards.forEach(card=>{if(shouldOpen)openExpandableCard(card);else closeExpandableCard(card);syncBestiaryToggle(card)});
+   syncBestiaryToggleAllButton();
+  });
+  document.getElementById('bestiaryResetBtn').addEventListener('click',()=>{
+   clearTimeout(searchDebounce);search.value='';
+   document.getElementById('bestiaryOriginFilter').value='';
+   document.getElementById('bestiaryCategoryFilter').value='';
+   document.getElementById('bestiaryThreatFilter').value='';
+   renderBestiary();
+  });
+  renderBestiary();
+ }
  if(page==='racas'){
   document.getElementById('raceSearch').addEventListener('input',renderRaces);
   document.querySelectorAll('.race-card').forEach(card=>card.addEventListener('toggle',()=>{playRaceEmblemMotion(card);replayExpandableMotion(card)}));
@@ -1186,12 +1739,9 @@ function navigate(page){
  window.scrollTo({top:0,behavior:'smooth'});
 }
 document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));
-document.getElementById('pageContent').addEventListener('click',e=>{const traitShare=e.target.closest('[data-share-trait]');if(traitShare){e.preventDefault();e.stopPropagation();shareTraitCard(traitShare);return}const raceBonus=e.target.closest('[data-share-race-bonus]');if(raceBonus){e.preventDefault();e.stopPropagation();shareRaceBlock(raceBonus,'bonus');return}const raceTalent=e.target.closest('[data-share-race-talent]');if(raceTalent){e.preventDefault();e.stopPropagation();shareRaceBlock(raceTalent,'talent');return}const toggle=e.target.closest('[data-toggle-card]');if(toggle){e.preventDefault();e.stopPropagation();const card=toggle.closest('.physical-card,.trait-card');if(card){requestExpandableToggle(card);if(card.matches('.trait-card'))syncTraitToggle(card);else syncCardToggle(card)}return}const share=e.target.closest('[data-share-card]');if(share){e.preventDefault();e.stopPropagation();sharePhysicalCard(share);return}const summary=e.target.closest('.physical-card > .card-top, .race-card > .race-top, .trait-card > .trait-top');if(summary&&summary.parentElement.open&&!e.target.closest('button')){e.preventDefault();requestExpandableToggle(summary.parentElement);return}const b=e.target.closest('[data-go]');if(b)navigate(b.dataset.go)});
+document.getElementById('pageContent').addEventListener('click',e=>{const traitShare=e.target.closest('[data-share-trait]');if(traitShare){e.preventDefault();e.stopPropagation();shareTraitCard(traitShare);return}const raceBonus=e.target.closest('[data-share-race-bonus]');if(raceBonus){e.preventDefault();e.stopPropagation();shareRaceBlock(raceBonus,'bonus');return}const raceTalent=e.target.closest('[data-share-race-talent]');if(raceTalent){e.preventDefault();e.stopPropagation();shareRaceBlock(raceTalent,'talent');return}const toggle=e.target.closest('[data-toggle-card]');if(toggle){e.preventDefault();e.stopPropagation();const card=toggle.closest('.physical-card,.trait-card,.bestiary-card');if(card){requestExpandableToggle(card);if(card.matches('.trait-card'))syncTraitToggle(card);else if(card.matches('.bestiary-card'))syncBestiaryToggle(card);else syncCardToggle(card)}return}const share=e.target.closest('[data-share-card]');if(share){e.preventDefault();e.stopPropagation();sharePhysicalCard(share);return}const summary=e.target.closest('.physical-card > .card-top, .race-card > .race-top, .trait-card > .trait-top, .bestiary-card > .bestiary-top');if(summary&&summary.parentElement.open&&!e.target.closest('button')){e.preventDefault();requestExpandableToggle(summary.parentElement);if(summary.parentElement.matches('.bestiary-card'))syncBestiaryToggle(summary.parentElement);return}const b=e.target.closest('[data-go]');if(b)navigate(b.dataset.go)});
 document.getElementById('themeBtn').innerHTML=svgIcon('glow');
 document.getElementById('brandGlyph').innerHTML=svgIcon('tower','ui-icon lg');
-document.getElementById('heroFactTower').innerHTML=svgIcon('tower');
-document.getElementById('heroFactRecords').innerHTML=svgIcon('database');
-document.getElementById('heroFactStatus').innerHTML=svgIcon('circle');
 document.getElementById('themeBtn').addEventListener('click',()=>{document.body.classList.toggle('quiet-mode');document.getElementById('themeBtn').innerHTML=svgIcon(document.body.classList.contains('quiet-mode')?'circle':'glow');document.getElementById('themeBtn').title=document.body.classList.contains('quiet-mode')?'Ativar efeitos de iluminação':'Reduzir efeitos de iluminação';toast(document.body.classList.contains('quiet-mode')?'Iluminação reduzida.':'Iluminação ativada.')});
 let toastTimer=0;
 function toast(msg){const t=document.getElementById('toast');clearTimeout(toastTimer);t.textContent=msg;t.classList.add('show');toastTimer=window.setTimeout(()=>{t.classList.remove('show');toastTimer=0},2200)}
@@ -1354,6 +1904,25 @@ async function createTraitShareAsset(card,trait){
  clone.open=true;clone.removeAttribute('id');clone.classList.remove('motion-reveal','is-visible');
  clone.style.width=width+'px';clone.style.maxWidth=width+'px';
  clone.querySelectorAll('.trait-card-controls,[data-share-trait],[data-toggle-card]').forEach(control=>control.remove());
+ /*
+  * Correção específica da raridade Único:
+  * sua auréola usa um pseudo-elemento ::after com color-mix(). O html2canvas
+  * 1.4.1 não interpreta com segurança o color(srgb ...) que o Chromium devolve
+  * para a borda desse pseudo-elemento. Os demais traços não possuem essa auréola,
+  * por isso somente eles não apresentavam falha na captura.
+  * No clone de captura, resolvemos a cor para rgba() e congelamos o pulso; a
+  * página original continua animada e visualmente inalterada.
+  */
+ const captureStyle=document.createElement('style');
+ captureStyle.textContent=`
+  .share-capture-stage .trait-theme-unico .trait-sigil::after{
+   border-color:rgba(255,94,112,.45)!important;
+   animation:none!important;
+   transform:scale(1)!important;
+   opacity:.65!important;
+  }
+ `;
+ stage.appendChild(captureStyle);
  stage.appendChild(clone);document.body.appendChild(stage);
  let canvas=null;
  try{
